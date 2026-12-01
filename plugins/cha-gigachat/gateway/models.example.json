@@ -1,0 +1,15 @@
+{
+  "providers": {
+    "gigachat": {
+      "baseUrl": "http://127.0.0.1:49837/v1",
+      "api": "openai-completions",
+      "apiKey": "CHA_GIGACHAT_LOCAL_KEY",
+      "models": [
+        {
+          "id": "GigaChat-2",
+          "name": "GigaChat-2"
+        }
+      ]
+    }
+  }
+}

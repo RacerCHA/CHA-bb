@@ -25,3 +25,5 @@ bb plugin build .
 bb plugin install .
 ```
 
+
+[Локальный шлюз для Pi и пример настройки](gateway/README.md)
