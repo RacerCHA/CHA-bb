@@ -1,0 +1,5 @@
+Русский словарь BB (omiusgm/bb-plugin-rus), v1.0.3, 2107 пар.
+Репозиторий: https://github.com/omiusgm/bb-plugin-rus
+Коммит: 2863e309d28ebfd1ebb6c3e90bc9739477660861
+Словарь: https://github.com/omiusgm/bb-plugin-rus/blob/2863e309d28ebfd1ebb6c3e90bc9739477660861/dict/ru.json
+Лицензия и уведомления: LICENSE, THIRD_PARTY_NOTICES.md

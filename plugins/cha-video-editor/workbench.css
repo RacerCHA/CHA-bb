@@ -1,0 +1,83 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-wb {
+  margin: 8px 0;
+  border-top: 1px solid var(--ws-line);
+  min-width: 0;
+}
+.cha-wb summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 8px 0;
+}
+.cha-wb nav,
+.cha-wb-list > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.cha-wb fieldset {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.cha-wb label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 6px 0;
+  font-size: 12px;
+}
+.cha-wb label:has(input[type="checkbox"]) {
+  flex-direction: row;
+  align-items: center;
+}
+.cha-wb button,
+.cha-wb select,
+.cha-wb input:not([type="checkbox"]),
+.cha-wb a {
+  max-width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-field);
+  padding: 4px 6px;
+}
+.cha-wb button,
+.cha-wb a {
+  cursor: pointer;
+}
+.cha-wb [aria-pressed="true"] {
+  border-color: var(--ws-selection-edge);
+}
+.cha-wb button:disabled {
+  opacity: 0.5;
+}
+.cha-wb h4 {
+  margin: 12px 0 4px;
+}
+.cha-wb-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+.cha-wb-list > div,
+.cha-wb-list > label {
+  border-bottom: 1px solid var(--ws-line);
+  padding: 5px 0;
+}
+.cha-wb small,
+.cha-wb-list strong {
+  display: block;
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+.cha-wb small {
+  color: var(--ws-secondary);
+}
+.cha-wb [role="alert"] {
+  color: var(--ws-error);
+}
+}

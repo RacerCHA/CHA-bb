@@ -1,0 +1,91 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-mixer {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  font-size: 12px;
+  color: var(--ws-text);
+}
+.cha-mixer fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.cha-mixer button,
+.cha-mixer select,
+.cha-mixer input[type="number"] {
+  border: 1px solid var(--ws-line);
+  background: var(--ws-field);
+  color: inherit;
+  border-radius: 6px;
+  padding: 4px 6px;
+}
+.cha-mixer button[aria-pressed="true"] {
+  color: var(--ws-selected);
+  border-color: var(--ws-selection-edge);
+}
+.cha-mix-strips {
+  display: flex;
+  overflow-x: auto;
+  align-items: stretch;
+  gap: 4px;
+  padding-bottom: 5px;
+}
+.cha-mix-strips button {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: column;
+  flex: 0 0 54px;
+  max-width: 75px;
+  height: 99px;
+  overflow: hidden;
+}
+.cha-mix-strips i {
+  display: block;
+  width: 3px;
+  min-height: 2px;
+  margin: 2px;
+  background: #66ad9b;
+}
+.cha-mix-strips b {
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 11px;
+}
+.cha-mixer small {
+  color: var(--ws-secondary);
+  font-size: 10px;
+}
+.cha-mix-actions,
+.cha-mix-block label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin: 4px 0;
+}
+.cha-mix-actions strong {
+  margin-right: auto;
+}
+.cha-mix-block {
+  border-top: 1px solid var(--ws-line);
+  padding: 6px 0;
+}
+.cha-mix-block summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.cha-mix-block label select,
+.cha-mix-block label input[type="number"] {
+  margin-left: auto;
+  max-width: 130px;
+}
+.cha-mixer output {
+  display: block;
+  color: var(--ws-text);
+  margin: 4px 0;
+}
+}

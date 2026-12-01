@@ -1,0 +1,152 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-pool {
+  min-width: 0;
+}
+.cha-pool-tools,
+.cha-pool-actions,
+.cha-pool-path {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.cha-pool-tools {
+  flex-wrap: nowrap;
+  margin: 6px 0;
+}
+.cha-pool-tools select {
+  flex: 1;
+  min-width: 0;
+}
+.cha-pool-tools button,
+.cha-pool-card,
+.cha-pool-offline,
+.cha-pool-dialog button,
+.cha-pool-tools select,
+.cha-pool-dialog select,
+.cha-pool-dialog input {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-field);
+  padding: 5px 7px;
+}
+.cha-pool-card {
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.cha-pool-offline {
+  color: var(--ws-alert);
+}
+.cha-pool-dialog {
+  box-sizing: border-box;
+  width: min(600px, 92vw);
+  max-height: 86vh;
+  overflow: auto;
+  color: var(--ws-text);
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  padding: 16px;
+  font:
+    13px/1.45 var(--ws-font);
+}
+.cha-pool-dialog::backdrop {
+  background: var(--ws-backdrop);
+}
+.cha-pool-dialog header,
+.cha-pool-dialog nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.cha-pool-dialog header {
+  justify-content: space-between;
+  font-size: 17px;
+}
+.cha-pool-dialog nav {
+  border-bottom: 1px solid var(--ws-line);
+  padding-bottom: 7px;
+  flex-wrap: wrap;
+}
+.cha-pool-dialog [aria-pressed="true"] {
+  border-color: var(--ws-selection-edge);
+  background: var(--ws-selection);
+}
+.cha-pool-dialog fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.cha-pool-dialog button {
+  cursor: pointer;
+}
+.cha-pool-dialog button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.cha-pool-dialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 6px 0;
+}
+.cha-pool-dialog input,
+.cha-pool-dialog select {
+  min-width: 0;
+}
+.cha-pool-dialog h4 {
+  margin: 18px 0 6px;
+}
+.cha-pool-dialog h3 {
+  margin: 5px 0;
+}
+.cha-pool-dialog p {
+  color: var(--ws-secondary);
+}
+.cha-pool-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 10px;
+}
+.cha-pool-dialog .cha-pool-source-list label {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+}
+.cha-pool-source-list,
+.cha-pool-files {
+  max-height: 180px;
+  overflow: auto;
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  margin: 6px 0;
+  padding: 3px 6px;
+}
+.cha-pool-source-list small,
+.cha-pool-files button {
+  display: block;
+}
+.cha-pool-source-list small {
+  color: var(--ws-secondary);
+  overflow-wrap: anywhere;
+}
+.cha-pool-files button {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border-color: transparent;
+}
+.cha-pool-path span {
+  overflow-wrap: anywhere;
+}
+.cha-pool-dialog [role="alert"] {
+  color: var(--ws-error);
+}
+}

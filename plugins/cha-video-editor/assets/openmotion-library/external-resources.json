@@ -1,0 +1,852 @@
+[
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/glean-wordmark.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/031bf147b6c278e54e082f7286bb2b28ea42451eded6059c75174f9d9fe77e25",
+    "sha256": "031bf147b6c278e54e082f7286bb2b28ea42451eded6059c75174f9d9fe77e25",
+    "bytes": 14647
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/lfs/original-soundtrack.m4a",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/35aa305ecacdc259c5417f712743500cf83b8150e1761f4cbbce5a427b57b10c",
+    "sha256": "35aa305ecacdc259c5417f712743500cf83b8150e1761f4cbbce5a427b57b10c",
+    "bytes": 1023125
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-00.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/d574b0b9e6e0b2508dba283303ab17d2d55fc022331582f8431afd5a60febf53",
+    "sha256": "d574b0b9e6e0b2508dba283303ab17d2d55fc022331582f8431afd5a60febf53",
+    "bytes": 1881
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-01.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/48835ed832e5f8db96b3b2cfab15fcc677a27b97d917344822a2fdceb7d865bd",
+    "sha256": "48835ed832e5f8db96b3b2cfab15fcc677a27b97d917344822a2fdceb7d865bd",
+    "bytes": 2060
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-02.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/337ef3d280edfd078d3dc4ac0e7991a415f38f2849f1c3c99038ab6ea85eb19b",
+    "sha256": "337ef3d280edfd078d3dc4ac0e7991a415f38f2849f1c3c99038ab6ea85eb19b",
+    "bytes": 2070
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-03.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/aadc197114ebd02103e67672b75919a32f037e9157fb1281536bae14533a4e0f",
+    "sha256": "aadc197114ebd02103e67672b75919a32f037e9157fb1281536bae14533a4e0f",
+    "bytes": 2120
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-04.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/7a7fb53f3d22816c9f2a9b1be5fa4c5f5b479125036d8e124065ad299e4f8cd7",
+    "sha256": "7a7fb53f3d22816c9f2a9b1be5fa4c5f5b479125036d8e124065ad299e4f8cd7",
+    "bytes": 2257
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-05.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/0afcf490dec1f2fe2960e88fc589eb5f8b5bb65a50003cc13f43be56c93efb67",
+    "sha256": "0afcf490dec1f2fe2960e88fc589eb5f8b5bb65a50003cc13f43be56c93efb67",
+    "bytes": 2063
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-06.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/ddcb5946fc3f72f5d7b9ea9e2d024378ba22fba4f6db0fa1b5798285bb762f8a",
+    "sha256": "ddcb5946fc3f72f5d7b9ea9e2d024378ba22fba4f6db0fa1b5798285bb762f8a",
+    "bytes": 2237
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-07.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/7c1f9b4a8071dde43e447dce0bbe7ed08b3df00520adf80f2d8c8236d318fa29",
+    "sha256": "7c1f9b4a8071dde43e447dce0bbe7ed08b3df00520adf80f2d8c8236d318fa29",
+    "bytes": 1895
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-08.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/6b4876b5df6665185b1052fd55383488e24bc6da13f982ee5ed0f817c1be0385",
+    "sha256": "6b4876b5df6665185b1052fd55383488e24bc6da13f982ee5ed0f817c1be0385",
+    "bytes": 2132
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-09.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/912e240df356c0826e4be22ef94a3ea7da0af0a523f5931d983c93812d869b16",
+    "sha256": "912e240df356c0826e4be22ef94a3ea7da0af0a523f5931d983c93812d869b16",
+    "bytes": 1926
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-10.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/fe8935cfc7cfcf8fb0f730b757c43aaaa1448d819097170a4dae3f0b96ef65ab",
+    "sha256": "fe8935cfc7cfcf8fb0f730b757c43aaaa1448d819097170a4dae3f0b96ef65ab",
+    "bytes": 1984
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-11.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/e8cae403c155203ddeb3f88ed80c26989a49e1c5d3bcf94bc510fd9f37678c59",
+    "sha256": "e8cae403c155203ddeb3f88ed80c26989a49e1c5d3bcf94bc510fd9f37678c59",
+    "bytes": 1818
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-12.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/7c1f9b4a8071dde43e447dce0bbe7ed08b3df00520adf80f2d8c8236d318fa29",
+    "sha256": "7c1f9b4a8071dde43e447dce0bbe7ed08b3df00520adf80f2d8c8236d318fa29",
+    "bytes": 1895
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/avatar-13.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/e8cae403c155203ddeb3f88ed80c26989a49e1c5d3bcf94bc510fd9f37678c59",
+    "sha256": "e8cae403c155203ddeb3f88ed80c26989a49e1c5d3bcf94bc510fd9f37678c59",
+    "bytes": 1818
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/person-one.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/e9b90cfc9f694fc930c8f095125e65ae720f29a7d0b2c2f4f6f899beacf7b9de",
+    "sha256": "e9b90cfc9f694fc930c8f095125e65ae720f29a7d0b2c2f4f6f899beacf7b9de",
+    "bytes": 12888
+  },
+  {
+    "path": "library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/published/assets/photos/person-two.jpg",
+    "kind": "reference",
+    "author": "Glean",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-f6f244d1-c549-4081-8a5d-f0e1e3660044/template.json",
+    "url": "https://r.open-design.ai/files/e0dfd7cc3a5d3c475e8b9a04bb1d2ca12e6e6599c347a5c1cb9df0d4aa2a4337",
+    "sha256": "e0dfd7cc3a5d3c475e8b9a04bb1d2ca12e6e6599c347a5c1cb9df0d4aa2a4337",
+    "bytes": 16992
+  },
+  {
+    "path": "library/templates/catalog/motion-d8eea6d9-b25b-4727-823d-d102070ea694/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-d8eea6d9-b25b-4727-823d-d102070ea694/published/assets/lfs/original-soundtrack.m4a",
+    "kind": "reference",
+    "author": "Xiaomi",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-d8eea6d9-b25b-4727-823d-d102070ea694/template.json",
+    "url": "https://r.open-design.ai/files/e8ae067d3008d0e8e2f30abc2c1133d4f2499a99740cf8db9ac8153b41436238",
+    "sha256": "e8ae067d3008d0e8e2f30abc2c1133d4f2499a99740cf8db9ac8153b41436238",
+    "bytes": 784810
+  },
+  {
+    "path": "library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "Lark",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-1e48dea5-903d-48f6-b10e-99a70f1c183d/template.json",
+    "url": "https://r.open-design.ai/files/4899fbb7f08c9aad917f0aa25724422a2deede78eae08aac3a21f9ae635003d0",
+    "sha256": "4899fbb7f08c9aad917f0aa25724422a2deede78eae08aac3a21f9ae635003d0",
+    "bytes": 888059
+  },
+  {
+    "path": "library/templates/catalog/motion-b31d078a-4e5e-461e-8b43-3101ee0a2f93/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-b31d078a-4e5e-461e-8b43-3101ee0a2f93/published/assets/lfs/original-soundtrack.m4a",
+    "kind": "reference",
+    "author": "Webflow",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-b31d078a-4e5e-461e-8b43-3101ee0a2f93/template.json",
+    "url": "https://r.open-design.ai/files/1225291a49acb0fc730bf9747aae7361d7fdf16c810c561bdb22cf969ab72054",
+    "sha256": "1225291a49acb0fc730bf9747aae7361d7fdf16c810c561bdb22cf969ab72054",
+    "bytes": 1722720
+  },
+  {
+    "path": "library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "Anthropic",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-dac924da-010f-4445-baf3-a39cb033e48f/template.json",
+    "url": "https://r.open-design.ai/files/e7ad834b163a1f3ec696c9cecfbbba3d25d7e011358712f14a759219a29fe51f",
+    "sha256": "e7ad834b163a1f3ec696c9cecfbbba3d25d7e011358712f14a759219a29fe51f",
+    "bytes": 187282
+  },
+  {
+    "path": "library/templates/catalog/motion-5eb6929e-d9f3-4a49-a69e-0363e45884dc/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-5eb6929e-d9f3-4a49-a69e-0363e45884dc/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "Google",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-5eb6929e-d9f3-4a49-a69e-0363e45884dc/template.json",
+    "url": "https://r.open-design.ai/files/ebd38afb0a6e4a510a5d088591774068a547b2b03385472027dda395d4e19780",
+    "sha256": "ebd38afb0a6e4a510a5d088591774068a547b2b03385472027dda395d4e19780",
+    "bytes": 795092
+  },
+  {
+    "path": "library/templates/catalog/motion-0ad92fd0-b2fb-4885-957c-b71152df15fd/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-0ad92fd0-b2fb-4885-957c-b71152df15fd/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "The Browser Company",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-0ad92fd0-b2fb-4885-957c-b71152df15fd/template.json",
+    "url": "https://r.open-design.ai/files/49c9b09c5f44acfc3da59759f6da7988a80d2550779fb81fa947a6a50abd39ad",
+    "sha256": "49c9b09c5f44acfc3da59759f6da7988a80d2550779fb81fa947a6a50abd39ad",
+    "bytes": 390215
+  },
+  {
+    "path": "library/templates/catalog/motion-0ad92fd0-b2fb-4885-957c-b71152df15fd/published/assets/wallpaper.jpg",
+    "kind": "reference",
+    "author": "The Browser Company",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-0ad92fd0-b2fb-4885-957c-b71152df15fd/template.json",
+    "url": "https://r.open-design.ai/files/8d86851992b9e01f3a8e8e9a5ea7fdb8e9d0b6cfe2a6c54efc2446f734bee47b",
+    "sha256": "8d86851992b9e01f3a8e8e9a5ea7fdb8e9d0b6cfe2a6c54efc2446f734bee47b",
+    "bytes": 48361
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/app-chatgpt.png",
+    "kind": "reference",
+    "author": "Granola",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/template.json",
+    "url": "https://r.open-design.ai/files/dde23cb45b93679d0019450729316ca6ef3644ea9d75bf4709a11d413a19e26f",
+    "sha256": "dde23cb45b93679d0019450729316ca6ef3644ea9d75bf4709a11d413a19e26f",
+    "bytes": 6813
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/app-cursor.png",
+    "kind": "reference",
+    "author": "Granola",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/template.json",
+    "url": "https://r.open-design.ai/files/4c462bd6255517db79208916c4178571e4d8a52038ebbbd2469299720b320892",
+    "sha256": "4c462bd6255517db79208916c4178571e4d8a52038ebbbd2469299720b320892",
+    "bytes": 4718
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/app-gmail.png",
+    "kind": "reference",
+    "author": "Granola",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/template.json",
+    "url": "https://r.open-design.ai/files/b7cfe92827c9ed836051e5213d8ec463e8abfba89c7e7cc229a5179b8770c1e1",
+    "sha256": "b7cfe92827c9ed836051e5213d8ec463e8abfba89c7e7cc229a5179b8770c1e1",
+    "bytes": 4849
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/app-google-docs.png",
+    "kind": "reference",
+    "author": "Granola",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/template.json",
+    "url": "https://r.open-design.ai/files/ae2dd7e8a4c357a66fb0108026f6c2d89eaf031ef42c4366a7194ba9bbf8d8ef",
+    "sha256": "ae2dd7e8a4c357a66fb0108026f6c2d89eaf031ef42c4366a7194ba9bbf8d8ef",
+    "bytes": 3271
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "Granola",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-a28f0e5d-aa8b-45a7-87f9-9afcac65a09b/template.json",
+    "url": "https://r.open-design.ai/files/846a482f23a61850e06acb7508cf891aa75b5a31197bcc9966253f1b986bf140",
+    "sha256": "846a482f23a61850e06acb7508cf891aa75b5a31197bcc9966253f1b986bf140",
+    "bytes": 341646
+  },
+  {
+    "path": "library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/published/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://r.open-design.ai/files/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  },
+  {
+    "path": "library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/published/assets/lfs/original-audio.m4a",
+    "kind": "reference",
+    "author": "Bolt",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/template.json",
+    "url": "https://r.open-design.ai/files/9331b2ea49c9dbd7949ad6f75d1ce3e0f731a6a07f9698f72295748a20acd35b",
+    "sha256": "9331b2ea49c9dbd7949ad6f75d1ce3e0f731a6a07f9698f72295748a20acd35b",
+    "bytes": 697488
+  },
+  {
+    "path": "library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/published/assets/media/meal-bowl.jpg",
+    "kind": "reference",
+    "author": "Bolt",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/template.json",
+    "url": "https://r.open-design.ai/files/0619d13849e787d7487d092093843fc0a60b8f3ad3457fa07466e0e684be2547",
+    "sha256": "0619d13849e787d7487d092093843fc0a60b8f3ad3457fa07466e0e684be2547",
+    "bytes": 27043
+  },
+  {
+    "path": "library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/published/assets/media/meal-steak.jpg",
+    "kind": "reference",
+    "author": "Bolt",
+    "license": "Published reference; no separate media redistribution grant documented",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/templates/catalog/motion-664184d9-593e-4984-b473-701248b69cfe/template.json",
+    "url": "https://r.open-design.ai/files/486e8efa0113979e5bc57b2c3acfedf8063ac0cac3f6aeef8a76161988db8d89",
+    "sha256": "486e8efa0113979e5bc57b2c3acfedf8063ac0cac3f6aeef8a76161988db8d89",
+    "bytes": 21563
+  },
+  {
+    "path": "library/skills/openmotion-design-remix/assets/liquid-glass-widgets/assets/hyperframes-logo-dark.svg",
+    "kind": "reference",
+    "author": "HeyGen / HyperFrames",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-design-remix/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-design-remix/assets/liquid-glass-widgets/assets/hyperframes-logo-dark.svg",
+    "sha256": "f9f942c43b465616c3af2fb8b07daf1cc05a4776903bbb27beb2bb608060e6c7",
+    "bytes": 7245
+  },
+  {
+    "path": "library/skills/openmotion-design-remix/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-design-remix/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "library/skills/openmotion-design-styles/assets/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-design-styles/assets/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "library/skills/openmotion-design-styles/assets/brand/openmotion-logo.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-design-styles/assets/brand/openmotion-logo.svg",
+    "sha256": "68afb0101d8588831bfab0ee7016fb96e0b02a07f1179ce3acc7b2a3e7f8d902",
+    "bytes": 6292
+  },
+  {
+    "path": "library/skills/openmotion-growth-teardown/assets/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-growth-teardown/assets/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "library/skills/openmotion-growth-teardown/assets/brand/openmotion-logo.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-growth-teardown/assets/brand/openmotion-logo.svg",
+    "sha256": "68afb0101d8588831bfab0ee7016fb96e0b02a07f1179ce3acc7b2a3e7f8d902",
+    "bytes": 6292
+  },
+  {
+    "path": "library/skills/openmotion-sale-carousel/assets/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-carousel/assets/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "library/skills/openmotion-sale-carousel/assets/brand/openmotion-logo.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-carousel/assets/brand/openmotion-logo.svg",
+    "sha256": "68afb0101d8588831bfab0ee7016fb96e0b02a07f1179ce3acc7b2a3e7f8d902",
+    "bytes": 6292
+  },
+  {
+    "path": "library/skills/openmotion-sale-countdown/assets/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-countdown/assets/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "library/skills/openmotion-sale-countdown/assets/brand/openmotion-logo.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-countdown/assets/brand/openmotion-logo.svg",
+    "sha256": "68afb0101d8588831bfab0ee7016fb96e0b02a07f1179ce3acc7b2a3e7f8d902",
+    "bytes": 6292
+  },
+  {
+    "path": "library/skills/openmotion-sale-promo/assets/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-promo/assets/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "library/skills/openmotion-sale-promo/assets/brand/openmotion-logo.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/skills/openmotion-sale-promo/assets/brand/openmotion-logo.svg",
+    "sha256": "68afb0101d8588831bfab0ee7016fb96e0b02a07f1179ce3acc7b2a3e7f8d902",
+    "bytes": 6292
+  },
+  {
+    "path": "template-library/decision-tree/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/decision-tree/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "template-library/nyt-graph/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/nyt-graph/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/intro.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/intro.jpg",
+    "sha256": "cbc4378091d78539211b6ada0799a707728b4b848e30cedbeec193b28adc5642",
+    "bytes": 18102
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/reel.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/reel.jpg",
+    "sha256": "888a8cd6bd512d915376dbf2751b2a9c3ad26bdd44f3776eebbaeb20db179458",
+    "bytes": 18655
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/gallery.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/gallery.jpg",
+    "sha256": "499c624ca291b9e7c6fbee22fa826b9544177e991d3df76e71f6e0d7b42f9ae3",
+    "bytes": 29523
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/editor.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/editor.jpg",
+    "sha256": "41b34e64361df67f397cb9abae94e8f8772cf8857c3a896dd9106b478f8a5597",
+    "bytes": 16792
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/outro.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/outro.jpg",
+    "sha256": "119dafa9adb7b38d5fe4a2d48ba8ef12581f6cf1950744e67cdc4c3650cc2479",
+    "bytes": 8655
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/choice.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/choice.jpg",
+    "sha256": "65fe35c925210b5affc1104f514a7e3f4c2e8fc57bfdf64f9cc585e32b14af88",
+    "bytes": 5255
+  },
+  {
+    "path": "template-library/filmstrips/openmotion-welcome/statement.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/openmotion-welcome/statement.jpg",
+    "sha256": "3b288df60649929a37a4bbab566cd0d7f9e7c79b38e2711b43481488d5fb5068",
+    "bytes": 8893
+  },
+  {
+    "path": "packages/design-system/brand/loading-mark.svg",
+    "kind": "reference",
+    "author": "OpenMotion / OpenDesign",
+    "license": "Brand identity; separate permission from the mark owner",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/BRANDKIT.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/packages/design-system/brand/loading-mark.svg",
+    "sha256": "4e9af33e2103ef8f47add01f8194fbcb8dfb9d8e831bea49a07826f006615405",
+    "bytes": 888
+  },
+  {
+    "path": "template-library/openmotion-welcome/assets/horizon.webp",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/openmotion-welcome/assets/horizon.webp",
+    "sha256": "9deea00828c202ab0f75e29aba02790ce9e06bdd932d41fe66cd369aea314e78",
+    "bytes": 16970
+  },
+  {
+    "path": "template-library/openmotion-welcome/assets/sky.webp",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/openmotion-welcome/assets/sky.webp",
+    "sha256": "b56e21f472d49323f677c15b7add0060374c5cdfe0a1f54677e4dfa21527deaa",
+    "bytes": 17882
+  },
+  {
+    "path": "template-library/openmotion-welcome/assets/soundtrack.m4a",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/openmotion-welcome/assets/soundtrack.m4a",
+    "sha256": "f973283a2e5c4c86290efab8910e9ed36d0bc6c81e0735c6b5b88359f4900414",
+    "bytes": 469789
+  },
+  {
+    "path": "template-library/openmotion-welcome/poster.jpg",
+    "kind": "reference",
+    "author": "OpenDesign · official reference film, 2026-10-16",
+    "license": "Reference film and music retain separate rights; no independent clearance is represented",
+    "terms": "https://x.com/OpenDesignHQ/status/2111023212129829086",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/openmotion-welcome/poster.jpg",
+    "sha256": "e66123ad35c32db7536c154ae5110ea3e2355e74ed4e03d078d50ff3dc442a6c",
+    "bytes": 33015
+  },
+  {
+    "path": "template-library/filmstrips/product-promo/scene1-logo-intro.jpg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/product-promo/scene1-logo-intro.jpg",
+    "sha256": "fc10b9f6e6d59ecb7f6a67b339e4ffd825659cea6ea1a6b0765e85907e12fc7c",
+    "bytes": 2849
+  },
+  {
+    "path": "template-library/filmstrips/product-promo/scene2-4-canvas.jpg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/product-promo/scene2-4-canvas.jpg",
+    "sha256": "f23c1eaf90df1b0b646ecd2e151aa5dc47e928fd89a59bbf659a7ee817cd1563",
+    "bytes": 9299
+  },
+  {
+    "path": "template-library/filmstrips/product-promo/scene5-logo-outro.jpg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/filmstrips/product-promo/scene5-logo-outro.jpg",
+    "sha256": "fb9bdee09a76da334a44964ef2ba8b424d339de9e5d4597e334586181c1cc3bf",
+    "bytes": 3174
+  },
+  {
+    "path": "template-library/product-promo/assets/figma-cursors.svg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/product-promo/assets/figma-cursors.svg",
+    "sha256": "fc502bfd3a3068bdbcf9eae4e6db8d24961ade74c784f2874b087042c24dab2a",
+    "bytes": 1477
+  },
+  {
+    "path": "template-library/product-promo/assets/figma-logo-pieces.svg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/product-promo/assets/figma-logo-pieces.svg",
+    "sha256": "983a9465d8f3e58655a1a66f4dd9f294d720de046d68fa9e4540c7a821d4bb4b",
+    "bytes": 760
+  },
+  {
+    "path": "template-library/product-promo/assets/figma-logo-pills.svg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/product-promo/assets/figma-logo-pills.svg",
+    "sha256": "0260247a846428be258ffa69a70cb94cb03de3dd99de9cb30d5df54ae31638ba",
+    "bytes": 446
+  },
+  {
+    "path": "template-library/product-promo/poster.jpg",
+    "kind": "reference",
+    "author": "Figma · visual identity / HeyGen HyperFrames example",
+    "license": "Brand reference; no separate trademark/artwork grant",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/template-library/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/product-promo/poster.jpg",
+    "sha256": "3eb71becfea30857a4bf54fed62f0a2afa5ac287908bfec92b273d784dfa9098",
+    "bytes": 27288
+  },
+  {
+    "path": "template-library/product-promo/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/template-library/product-promo/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "library/components/showcase/app-showcase/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/app-showcase/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "library/components/showcase/aurora/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/aurora/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "library/components/showcase/glass-shard-title/assets/ferndale_studio_01_1k.hdr",
+    "kind": "reference",
+    "author": "Original asset owners · provided in HeyGen HyperFrames showcase; individual creator unlisted",
+    "license": "No separate media redistribution grant recorded in this checkout",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/glass-shard-title/assets/ferndale_studio_01_1k.hdr",
+    "sha256": "e76abcf0e02675ec3ec49a608e94742f1e9cb47069f99a31cc95233d29ca2745",
+    "bytes": 1632708
+  },
+  {
+    "path": "library/components/showcase/glass-shard-title/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/glass-shard-title/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "library/components/showcase/nyc-paris-flight/assets/map-nyc-paris.png",
+    "kind": "reference",
+    "author": "Original asset owners · provided in HeyGen HyperFrames showcase; individual creator unlisted",
+    "license": "No separate media redistribution grant recorded in this checkout",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/nyc-paris-flight/assets/map-nyc-paris.png",
+    "sha256": "982e87145e1f7aa4b97674dba2ceabc7605d67c46234d4f105cdb336ce411688",
+    "bytes": 451841
+  },
+  {
+    "path": "library/components/showcase/nyc-paris-flight/assets/sfx-mix.wav",
+    "kind": "reference",
+    "author": "Original asset owners · provided in HeyGen HyperFrames showcase; individual creator unlisted",
+    "license": "No separate media redistribution grant recorded in this checkout",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/nyc-paris-flight/assets/sfx-mix.wav",
+    "sha256": "e3da3426014c629093ef5a50883f24de6445d5ea9f636ad029b25cb68f854493",
+    "bytes": 1152044
+  },
+  {
+    "path": "library/components/showcase/nyc-paris-flight/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/components/showcase/nyc-paris-flight/vendor/gsap-3.14.2/dist/gsap.min.js",
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "bytes": 72779
+  },
+  {
+    "path": "studio/src/motion/voice-previews/byteplus/byteplus-zh_female_vv_uranus_bigtts.m4a",
+    "kind": "reference",
+    "author": "BytePlus / Volcano Engine",
+    "license": "Service voice sample; linked under the supplied notice",
+    "terms": "https://github.com/nexu-io/openmotion/blob/05a28737dc8e12da3909219b81eda812c99a112e/studio/src/motion/voice-previews/byteplus/NOTICE.md",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/studio/src/motion/voice-previews/byteplus/byteplus-zh_female_vv_uranus_bigtts.m4a",
+    "sha256": "b9e94f1929bfc03782a6865383546f55910267de8bf2e5976912bd6a76b4c422",
+    "bytes": 16926
+  },
+  {
+    "path": "library/brand-kits/assets/gsap.min.js",
+    "kind": "runtime",
+    "author": "Jack Doyle · GreenSock / Webflow",
+    "license": "GSAP Standard No Charge License",
+    "terms": "https://gsap.com/community/standard-license/",
+    "url": "https://raw.githubusercontent.com/nexu-io/openmotion/05a28737dc8e12da3909219b81eda812c99a112e/library/brand-kits/assets/gsap.min.js",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "bytes": 72927
+  }
+]

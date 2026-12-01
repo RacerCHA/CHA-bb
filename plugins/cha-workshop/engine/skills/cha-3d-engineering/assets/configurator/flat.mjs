@@ -1,0 +1,13 @@
+import makerjs from "makerjs";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { join } from "node:path";
+import { validate } from "./model.mjs";
+const [input, directory] = process.argv.slice(2);
+if (!input || !directory) throw new Error("node flat.mjs parameters.json NEW_DIRECTORY");
+const params = JSON.parse(await readFile(input,"utf8"));
+validate(params);
+const profile = new makerjs.models.Ring(params.outer / 2, params.bore / 2);
+profile.units = makerjs.unitType.Millimeter;
+await mkdir(directory);
+await writeFile(join(directory,"profile.svg"),makerjs.exporter.toSVG(profile,{useSvgPathOnly:false}));
+await writeFile(join(directory,"profile.dxf"),makerjs.exporter.toDXF(profile));

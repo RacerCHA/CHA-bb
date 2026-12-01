@@ -1,0 +1,21 @@
+OpenMotion contributors, nexu-io/openmotion, Apache License 2.0.
+Source revision 05a28737dc8e12da3909219b81eda812c99a112e.
+beat-grid.ts, font-asset.ts, composition-variable.ts and canvas-box.ts from packages/edit-core, used without modification.
+GSAP is a separate Webflow product. It is not distributed with these files.
+The packages/edit-core modules reachable from commands.ts and schema.ts, related
+shared asset dictionaries and design tokens are copied from the same Apache-2.0
+upstream revision. They are used by the standalone native command adapter.
+Modified files for the CHA integration: keyframe-eases.ts uses a locally written
+analytic monotone timing adapter; gsap-mutations.ts references an owner-supplied
+offline runtime at /cha-runtime/gsap.js when adding the first timeline.
+Regression tests and two HTML source fixtures for OpenMotion Welcome are
+authored upstream under Apache-2.0. See template-library/openmotion-welcome/NOTICE.md.
+snapEngine.ts is copied from studio/src/components/editor. timelineSnapping.ts
+from studio/src/player/components uses a local type projection and its original
+roundToCenti formula. Both retain upstream Apache-2.0 terms.
+composition-canvas.ts is copied from packages/edit-core. Its root validation also accepts main, section and article in CHA.
+canvas-position.ts normalises missing linkedom inline CSS values to the CSSOM empty string.
+Caption source operations, caption artwork, subtitle parsing and source-relative
+transcript mapping come from packages/edit-core/captions.ts, shared/caption-style.ts
+and shared/transcript.ts at the same revision. The CHA adapter exposes timedTextSource
+to write already-mapped edition cues with their authored word timestamps.

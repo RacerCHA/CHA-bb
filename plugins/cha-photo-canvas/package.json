@@ -1,0 +1,19 @@
+{
+  "name": "bb-plugin-cha-photo-canvas",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50.1 <1",
+    "bbPluginSdk": ">=0.6.88 <1"
+  },
+  "bb": {
+    "name": "Фотохолст",
+    "description": "Генерация в чате и редактор изображений с масками, позами и референсами.",
+    "branding": {
+      "icon": "Palette"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  }
+}

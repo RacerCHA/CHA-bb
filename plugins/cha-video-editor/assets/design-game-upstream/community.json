@@ -1,0 +1,414 @@
+[
+  {
+    "id": "community-starry-nightrider",
+    "title": "Starry Nightrider",
+    "description": "Ride through Van Gogh's Starry Night, collect glowing orbs and carry them to the church steeple.",
+    "genre": "casual",
+    "style": "3d",
+    "url": "https://starrynightrider.com",
+    "author": "@ebbyamir",
+    "postUrl": "https://x.com/ebbyamir/status/2120284261089673376",
+    "model": "Claude Fable 5.2",
+    "embeddable": false,
+    "zh": {
+      "title": "星月夜骑行",
+      "description": "在梵高《星月夜》里骑行，收集光球送进教堂尖顶。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-uno-com-escada",
+    "title": "Uno com Escada",
+    "description": "Drive a 1996 Fiat Uno with a ladder on the roof around a race circuit; car, forest and engine sound all generated in code.",
+    "genre": "racing",
+    "style": "3d",
+    "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+    "author": "@ViktorKav",
+    "postUrl": "https://x.com/ViktorKav/status/2122647483281015155",
+    "model": "Claude Fable 5.2",
+    "embeddable": false,
+    "zh": {
+      "title": "车顶扛梯子的 Uno 赛车",
+      "description": "开着车顶绑梯子的 1996 年菲亚特 Uno 跑赛道，车、树林和引擎声都由代码生成。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-what-the-water-keeps",
+    "title": "What the Water Keeps",
+    "description": "A slow first-person boat ride through eight dreamlike worlds in one night, steering with WASD.",
+    "genre": "story",
+    "style": "3d",
+    "url": "https://what-the-water-keeps.vercel.app/",
+    "author": "@kevin_t_ngo",
+    "postUrl": "https://x.com/kevin_t_ngo/status/2119868968307695818",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "水留下的东西",
+      "description": "第一人称乘小船一夜穿过八个梦境般的场景，WASD 划船转向。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-evensong",
+    "title": "Evensong",
+    "description": "A dark-fantasy souls-like boss fight with roll, block, lock-on and healing flasks.",
+    "genre": "shooter",
+    "style": "3d",
+    "url": "https://evensong-phi.vercel.app/",
+    "author": "@kevin_t_ngo",
+    "postUrl": "https://x.com/kevin_t_ngo/status/2120238844754923874",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "晚祷",
+      "description": "黑暗奇幻魂系 Boss 战：翻滚、格挡、锁定、喝药。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-mirror-earth",
+    "title": "Mirror Earth",
+    "description": "Pick any real place on Earth and walk, drive or fly a helicopter through it, with live real-world weather; press B to destroy what you look at.",
+    "genre": "casual",
+    "style": "voxel",
+    "url": "https://www.spawn.co/@mattshumer/earth?room=local",
+    "author": "@mattshumer_",
+    "postUrl": "https://x.com/mattshumer_/status/2119877065701036047",
+    "model": "Claude Fable 5.2（Spawn 平台）",
+    "embeddable": false,
+    "zh": {
+      "title": "镜像地球",
+      "description": "任选地球上的真实地点步行、开车或开直升机，天气与现实同步，按 B 可破坏眼前建筑。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-tennis-go-wild",
+    "title": "Tennis (Go Wild)",
+    "description": "Looks like a Pong clone until you play it: Fable 5.2's answer to 'go wild making a game'.",
+    "genre": "casual",
+    "style": "minimal",
+    "url": "https://tennis.sixfingerpunch.com/",
+    "author": "@photonstorm",
+    "postUrl": "https://x.com/photonstorm/status/2120330010112434313",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "网球（放飞版）",
+      "description": "看着像《Pong》，玩起来才发现玩法会不断变化。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-mist-locked-mountain-gate",
+    "title": "Mist-Locked Mountain Gate",
+    "description": "A Chinese-ink 3D action game: fight with sword combos, dodge and restore the stone statues; one 30 MB HTML file.",
+    "genre": "shooter",
+    "style": "3d",
+    "url": "https://op7418.github.io/guizang-game-skill/",
+    "author": "@op7418",
+    "postUrl": "https://x.com/op7418/status/2120694045299327187",
+    "model": "Claude Fable 5.2（guizang-game-skill）",
+    "embeddable": true,
+    "zh": {
+      "title": "雾锁山门",
+      "description": "水墨风 3D 动作游戏，连招、闪避、让石像归位，全部打包在一个 30MB 的 HTML 里。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-omw-castle-valley",
+    "title": "omw: Castle Valley",
+    "description": "First-person walk through a castle valley rendered as oil-paint brush strokes, with torch and sword.",
+    "genre": "story",
+    "style": "3d",
+    "url": "https://omw-game.kimaki.dev",
+    "author": "@__morse",
+    "postUrl": "https://x.com/__morse/status/2122013410309153042",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "油画城堡山谷",
+      "description": "第一人称拿火把和剑走进油画笔触的城堡山谷，可挥剑、跳跃。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-lanternfall",
+    "title": "LANTERNFALL",
+    "description": "Isometric squad action: lead a warden, reaver, fletcher and lamplighter through the dark moor.",
+    "genre": "shooter",
+    "style": "3d",
+    "url": "https://loktar00.github.io/lanternfall/",
+    "author": "@loktar00",
+    "postUrl": "https://x.com/loktar00/status/2120192761542615271",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "灯落",
+      "description": "斜视角小队战斗，带四名职业角色在黑暗荒原中点灯推进。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-maad-maxxing",
+    "title": "MAAD MAXXING",
+    "description": "Desert car-combat runner: steer, slam and boost through raiders; 100% code with no models or textures.",
+    "genre": "racing",
+    "style": "3d",
+    "url": "https://maad-maxxing.vercel.app/",
+    "author": "@Andrew_Blumson",
+    "postUrl": "https://x.com/Andrew_Blumson/status/2120599812512833557",
+    "model": "Claude Fable 5.2 + ElevenLabs（音效）",
+    "embeddable": true,
+    "zh": {
+      "title": "疯狂麦克斯式狂飙",
+      "description": "沙漠战车跑酷：转向、撞击、加速冲过掠夺者，没有任何模型和贴图，全是代码。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-gilt-and-gutter",
+    "title": "Gilt & Gutter",
+    "description": "A 1v1 first-person shooter with two playable characters, each with their own weapon.",
+    "genre": "shooter",
+    "style": "3d",
+    "url": "https://gilt-and-gutter.vercel.app/",
+    "author": "@kevin_t_ngo",
+    "postUrl": "https://x.com/kevin_t_ngo/status/2119900487688622171",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "镀金与阴沟",
+      "description": "1 对 1 第一人称射击，两名可选角色各有武器。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-papertrails",
+    "title": "Papertrails",
+    "description": "Walk an endless pop-up papercraft world where trees, houses and hills fold up around you.",
+    "genre": "casual",
+    "style": "3d",
+    "url": "https://xikhar.github.io/papertrails/",
+    "author": "@xikhar",
+    "postUrl": "https://x.com/xikhar/status/2122682962647122403",
+    "model": "Claude Fable 5.2 + Opus 5.5",
+    "embeddable": true,
+    "zh": {
+      "title": "纸艺小径",
+      "description": "在无尽的立体书纸艺世界里散步，树、房子、山丘从地面折叠升起。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-vice-86",
+    "title": "VICE '86",
+    "description": "Open-world driving in a neon 1986 Miami with its own WebGL2 renderer; rain, cars and engine sounds all from code.",
+    "genre": "racing",
+    "style": "3d",
+    "url": "https://heat.pplx.app",
+    "author": "@AravSrinivas",
+    "postUrl": "https://x.com/AravSrinivas/status/2122338465648103676",
+    "model": "Claude Fable 5.2（Perplexity Teammate）",
+    "embeddable": false,
+    "zh": {
+      "title": "罪恶 '86",
+      "description": "1986 年霓虹迈阿密的开放世界驾驶，自写 WebGL2 渲染器，雨、车、引擎声都是代码生成。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-starfall-moba",
+    "title": "Starfall",
+    "description": "A 5v5 MOBA in the browser: one human player plus nine AI heroes, all art and sound procedurally generated.",
+    "genre": "shooter",
+    "style": "3d",
+    "url": "https://sanwan.ai/games/xingyun-moba/",
+    "author": "@FuSheng_0306",
+    "postUrl": "https://x.com/FuSheng_0306/status/2121237878097207583",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "星陨战纪",
+      "description": "浏览器里的 5v5 MOBA：1 名真人加 9 名 AI 英雄，美术和音效全部程序生成。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-goku-four-star-road",
+    "title": "Goku: Four-Star Road",
+    "description": "Fan action game: kid Goku fights through the Red Ribbon Army camp to find the four-star Dragon Ball.",
+    "genre": "platformer",
+    "style": "3d",
+    "url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+    "author": "@aniketjart",
+    "postUrl": "https://x.com/aniketjart/status/2121793239175119279",
+    "model": "Claude Fable 5.2 + three.js（Crayon 平台）",
+    "embeddable": false,
+    "zh": {
+      "title": "悟空：四星珠之路",
+      "description": "《龙珠》同人动作游戏，小悟空闯红缎带军营地寻找四星珠。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-rug-racers",
+    "title": "Rug Racers",
+    "description": "Toy-car racing on the childhood play rug: drift, boost and jump through 3 laps against AI cars.",
+    "genre": "racing",
+    "style": "3d",
+    "url": "https://noclipepe.pages.dev/rug/",
+    "author": "@noclipepe",
+    "postUrl": "https://x.com/noclipepe/status/2119728047754547326",
+    "model": "GPT-6.2 Sol / Claude Fable 5.2（帖子对比两版同提示词作品，试玩页未注明是哪版）",
+    "embeddable": true,
+    "zh": {
+      "title": "地毯赛车",
+      "description": "在儿时的游戏地毯上开玩具车，漂移、加速、跳跃，与 AI 赛三圈。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-rambo-dino",
+    "title": "Dino Run: Locked In",
+    "description": "The Chrome offline T-Rex runner rebuilt in 3D with a Rambo headband: jump and duck past cacti in the desert.",
+    "genre": "platformer",
+    "style": "3d",
+    "url": "https://noclipepe.pages.dev/dino",
+    "author": "@noclipepe",
+    "postUrl": "https://x.com/noclipepe/status/2119927838321328577",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "兰博小恐龙",
+      "description": "把 Chrome 断网小恐龙做成 3D，绑上兰博头巾，在沙漠里跳跃、下蹲躲仙人掌。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-hadal",
+    "title": "HADAL",
+    "description": "Dive from a sunlit reef into the Mariana Trench: swim, board a submarine and find 18 hidden discoveries as you descend.",
+    "genre": "story",
+    "style": "3d",
+    "url": "https://mariana.pplx.app",
+    "author": "@AravSrinivas",
+    "postUrl": "https://x.com/AravSrinivas/status/2122713692324384793",
+    "model": "Claude Fable 5.2（Perplexity Teammate）",
+    "embeddable": false,
+    "zh": {
+      "title": "深渊潜航",
+      "description": "从阳光礁石潜入马里亚纳海沟，游泳、登上潜艇，下潜途中寻找 18 处发现。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-i-would-have-gotten-away",
+    "title": "I Would Have Gotten Away With It",
+    "description": "Reverse Scooby-Doo: you are the villain, dress up as a monster and scare visitors off your manor before the kids unmask you.",
+    "genre": "horror",
+    "style": "anime",
+    "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+    "author": "@emollick",
+    "postUrl": "https://x.com/emollick/status/2119876449494540554",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "本来我能逃掉的",
+      "description": "反向《史酷比》：你扮成怪物当反派，把访客吓出庄园，别被孩子们揭穿面具。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-turbo-tails",
+    "title": "Turbo Tails",
+    "description": "Cartoon 3D kart racer with 6 animal racers, drifting, ramps, coins and turbo; single player or multiplayer.",
+    "genre": "racing",
+    "style": "3d",
+    "url": "https://turbo-tails.vercel.app",
+    "author": "@petergyang",
+    "postUrl": "https://x.com/petergyang/status/2119901658394358005",
+    "model": "Claude Fable 5.2",
+    "embeddable": true,
+    "zh": {
+      "title": "涡轮尾巴",
+      "description": "卡通 3D 卡丁车，6 个动物车手，漂移、跳台、吃金币攒涡轮，支持单人和多人。"
+    },
+    "external": true
+  },
+  {
+    "id": "community-saltline",
+    "title": "Saltline",
+    "description": "A 3D shooter in a shipyard against robot dogs and drones; models, sound and textures generated from scratch.",
+    "genre": "shooter",
+    "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+    "author": "@felixrieseberg",
+    "postUrl": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "model": "Fable 5.2",
+    "embeddable": false,
+    "external": true
+  },
+  {
+    "id": "community-shipwreck",
+    "title": "Antikythera Dive",
+    "description": "Dive into a wreck to find the Antikythera mechanism. Graphics and sound are generated by code in one HTML file.",
+    "genre": "story",
+    "url": "https://claude.ai/artifact/ReCBQGZ4EirKSiEmT8XXfs",
+    "author": "@edwinarbus",
+    "postUrl": "https://x.com/edwinarbus/status/2102463453176979794",
+    "model": "Opus 5.5",
+    "embeddable": false,
+    "external": true
+  },
+  {
+    "id": "community-sky-reach",
+    "title": "Sky Reach",
+    "description": "Fly a ship down to a planet surface, land and explore on foot.",
+    "genre": "casual",
+    "url": "https://tesana.com/game/sky-reach",
+    "author": "@jonesiller",
+    "postUrl": "https://x.com/Rubzem/status/2104253584737230926",
+    "model": "Opus 5.5",
+    "embeddable": false,
+    "external": true
+  },
+  {
+    "id": "community-little-prince",
+    "title": "The Little Prince: Star Journey",
+    "description": "Explore each planet of The Little Prince as a watercolour 3D scene. Needs hardware acceleration in the browser.",
+    "genre": "story",
+    "url": "https://littleprince.dev/",
+    "author": "@Saccc_c",
+    "postUrl": "https://x.com/Saccc_c/status/2109962425512734739",
+    "model": "Opus 5.5",
+    "embeddable": true,
+    "external": true
+  },
+  {
+    "id": "community-voxel-musou",
+    "title": "Voxel Musou",
+    "description": "One hero against 300 voxel soldiers, with combos, dodges and a special attack.",
+    "genre": "shooter",
+    "url": "https://voxel-musou.vercel.app",
+    "author": "@BubuStd",
+    "postUrl": "https://x.com/BubuStd/status/2102991290568954264",
+    "model": "Opus 5.5",
+    "embeddable": true,
+    "external": true
+  },
+  {
+    "id": "community-turbo-kart",
+    "title": "Turbo Kart Rally",
+    "description": "Kart racing with drifting and item pickups, generated in one pass.",
+    "genre": "racing",
+    "url": "https://bridge-mind.github.io/turbo-kart-rally/",
+    "author": "@bridgemindai",
+    "postUrl": "https://x.com/bridgemindai/status/2102451997395866021",
+    "model": "Opus 5.5",
+    "embeddable": true,
+    "external": true
+  }
+]

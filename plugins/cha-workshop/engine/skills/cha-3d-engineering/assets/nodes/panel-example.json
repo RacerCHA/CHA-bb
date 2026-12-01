@@ -1,0 +1,75 @@
+{
+  "project_id": "CHA-PANEL-DEMO",
+  "revision": "R1",
+  "units": "mm",
+  "frame": "Right-handed XYZ. Origin at lower left of the panel underside, X along width, Z up.",
+  "authority": "code",
+  "panel": {
+    "width": 100,
+    "height": 50,
+    "thickness": 10
+  },
+  "mount": {
+    "fixed_centres": [
+      [
+        10,
+        10
+      ],
+      [
+        90,
+        10
+      ]
+    ],
+    "diameter": 4.4
+  },
+  "service": {
+    "centre": [
+      36,
+      38
+    ],
+    "diameter": 5
+  },
+  "seat": {
+    "centre": [
+      65,
+      32
+    ],
+    "nominal_inlay": [
+      18,
+      10
+    ],
+    "depth": 2,
+    "side_clearance": 0.2,
+    "print_correction_per_side": 0,
+    "proud": 0.4,
+    "retention": {
+      "axis_pitch": 10,
+      "clearance_diameter": 3.4,
+      "insert_pilot_diameter": 4,
+      "insert_pilot_depth": 5.6,
+      "insert_length": 5,
+      "insert_od": 4.5,
+      "screw_length": 6
+    }
+  },
+  "frozen": {
+    "panel_xyz": [
+      100,
+      50,
+      10
+    ],
+    "fixed_centres": [
+      [
+        10,
+        10
+      ],
+      [
+        90,
+        10
+      ]
+    ],
+    "fixed_pitch": 80,
+    "fixed_diameter": 4.4
+  },
+  "printer_profile": "printer-k2-plus.json"
+}

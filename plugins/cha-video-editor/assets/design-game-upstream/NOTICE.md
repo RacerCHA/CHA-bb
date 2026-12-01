@@ -1,0 +1,3 @@
+OpenMotion 05a28737dc8e12da3909219b81eda812c99a112e, https://github.com/nexu-io/openmotion (Apache-2.0). See LICENSE. Design library originally Open Design, see catalog/NOTICE.md. Game kits include Three.js MIT and KayKit CC0, see game-kits/vendor/LICENSE-three.txt and game-kits/characters/LICENSE-KayKit.txt. The code in design-game-starters.ts, design-game-bridge.ts and design-game ZIP/portable helpers is adapted from the corresponding upstream modules. Local publication is a BB workspace feature.
+
+community.json transcribes the upstream catalogue's public titles, creator credit and links using studio/src/motion/game/gameCatalog.ts and community/more-games.json. Linked games, creator screenshots and their private source assets remain with their respective creators.

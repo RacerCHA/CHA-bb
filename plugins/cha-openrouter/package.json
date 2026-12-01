@@ -1,0 +1,30 @@
+{
+  "name": "bb-plugin-cha-openrouter",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "OpenRouter",
+    "description": "OpenRouter через подключение Pi",
+    "branding": {
+      "icon": "./icon.svg"
+    },
+    "server": "./server.ts",
+    "host": "./host.ts",
+    "experimental_providers": [
+      {
+        "kind": "agent",
+        "id": "openrouter",
+        "displayName": "OpenRouter"
+      }
+    ]
+  },
+  "dependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "zod": "^4.6.5",
+    "@earendil-works/pi-ai": "0.84.4"
+  }
+}

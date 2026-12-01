@@ -1,0 +1,160 @@
+@scope (:is(.ve-shell, .cha-finishing:not(.ve-shell *))) to (.ve-nativechat) {
+.cha-finishing {
+  padding: 10px 12px 14px;
+  color: var(--ws-text);
+  font:
+    12px/1.4 var(--ws-font);
+  border-top: 1px solid var(--ws-line);
+}
+.cha-finishing fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.cha-finishing label {
+  display: grid;
+  grid-template-columns: minmax(70px, 1fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0;
+}
+.cha-finishing select,
+.cha-finishing input[type="number"] {
+  min-width: 0;
+  color: inherit;
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  padding: 3px;
+}
+.cha-finishing button {
+  color: inherit;
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  min-height: 25px;
+  padding: 2px 7px;
+  cursor: pointer;
+}
+.cha-finishing button:disabled,
+.cha-finishing fieldset:disabled {
+  opacity: 0.55;
+}
+.cha-finishing button[aria-pressed="true"] {
+  background: var(--ws-selection);
+  color: var(--ws-selected);
+  border-color: var(--ws-selection-edge);
+}
+.cha-finish-tabs,
+.cha-finish-tools,
+.cha-curve-read,
+.cha-curve-handles {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.cha-finish-tools {
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+.cha-finish-tabs {
+  margin-bottom: 9px;
+}
+.cha-finish-tabs button {
+  flex: 1;
+}
+.cha-curve-read,
+.cha-levels dl div {
+  justify-content: space-between;
+}
+.cha-curve-read,
+.cha-finishing small {
+  color: var(--ws-secondary);
+  font-size: 10px;
+}
+.cha-curve-panel svg {
+  width: 100%;
+  height: 138px;
+  background: var(--ws-field);
+  touch-action: none;
+  user-select: none;
+  margin: 5px 0;
+}
+.cha-curve-panel svg .grid {
+  fill: none;
+  stroke: var(--ws-line);
+  stroke-width: 0.8;
+}
+.cha-curve-panel svg .cursor {
+  stroke: var(--ws-line);
+  stroke-width: 1;
+}
+.cha-curve-panel svg .curve {
+  fill: none;
+  stroke: var(--ws-active);
+  stroke-width: 2;
+}
+.cha-curve-panel .key {
+  fill: var(--ws-active);
+  stroke: var(--ws-active);
+  cursor: grab;
+}
+.cha-curve-panel .key.selected {
+  fill: var(--ws-text);
+}
+.cha-curve-panel .tangent {
+  stroke: var(--ws-secondary);
+}
+.cha-curve-panel .handle {
+  fill: var(--ws-active);
+  cursor: grab;
+}
+.cha-curve-handles > div {
+  min-width: 0;
+  flex: 1;
+}
+.cha-curve-handles label {
+  grid-template-columns: 1fr 1.2fr;
+}
+.cha-curve-handles input {
+  width: 100%;
+}
+.cha-finishing .cha-check {
+  display: flex;
+}
+.cha-scopes-plot {
+  display: block;
+  width: 100%;
+  height: 115px;
+}
+.cha-scopes-plot.vector {
+  width: min(100%, 190px);
+  height: auto;
+  aspect-ratio: 1;
+  margin: auto;
+}
+.cha-levels {
+  margin-top: 10px;
+}
+.cha-levels dl,
+.cha-levels dd {
+  margin: 0;
+}
+.cha-levels dl div,
+.cha-meter {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin: 3px 0;
+}
+.cha-meter meter {
+  flex: 1;
+  min-width: 30px;
+  height: 12px;
+}
+.cha-meter output,
+.cha-levels dd {
+  font-variant-numeric: tabular-nums;
+}
+}

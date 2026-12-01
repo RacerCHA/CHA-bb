@@ -1,0 +1,3 @@
+Источник: https://github.com/vibe-commerce-org/bb-vadim-setup/tree/dd4e86d18fb142e12690279f5eedff45d99b60e5/plugins/russifier/dict
+Лицензия: MIT, © 2026 Vadim Bakanov, полный текст в LICENSE.
+Пустые значения исключают строку из перевода. Параметры шаблонов имеют вид {0}.

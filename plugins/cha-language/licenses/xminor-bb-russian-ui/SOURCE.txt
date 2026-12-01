@@ -1,0 +1,2 @@
+Источник: https://github.com/xMinor-1/bb-plugins/tree/4944f5f9737f20aeccd8e2bb1e6742ca046a3775/plugins/russian-ui/src/dictionary
+Лицензия: MIT, © 2026 Foma, полный текст в LICENSE.

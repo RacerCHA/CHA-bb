@@ -1,0 +1,236 @@
+@scope (:is(.ve-shell, .cha-finishing:not(.ve-shell *))) to (.ve-nativechat) {
+.cha-grade-editor {
+  min-width: 0;
+  color: var(--ws-text);
+}
+.cha-grade-editor .grade-toolbar,
+.grade-toolrow,
+.grade-segments,
+.grade-secondary-actions,
+.grade-curve-controls,
+.grade-name,
+.grade-axes,
+.grade-wire-status,
+.grade-pick-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.grade-toolbar,
+.grade-axes,
+.grade-pick-status {
+  justify-content: space-between;
+}
+.grade-toolrow,
+.grade-name,
+.grade-secondary-actions,
+.grade-tabs {
+  margin: 7px 0;
+}
+.grade-segments button {
+  border-radius: 6px;
+}
+.grade-chain {
+  display: block;
+  margin: 7px 0;
+  color: var(--ws-text);
+}
+.grade-expanded {
+  position: fixed;
+  z-index: 25;
+  right: 12px;
+  top: 52px;
+  bottom: 32px;
+  width: min(440px, 83vw);
+  background: var(--ws-panel);
+  padding: 12px;
+  overflow: auto;
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.grade-diagram-scroll {
+  background: var(--ws-field);
+  overflow: auto;
+  max-height: 235px;
+  border: 1px solid var(--ws-line);
+  scrollbar-width: thin;
+}
+.grade-diagram-scroll svg {
+  display: block;
+}
+.grade-diagram-scroll g[role="button"] {
+  cursor: grab;
+  touch-action: none;
+}
+.grade-diagram-scroll .grade-port-in,
+.grade-diagram-scroll .grade-port-out {
+  fill: var(--ws-active);
+  stroke: var(--ws-active);
+  stroke-width: 1.5;
+  cursor: crosshair;
+}
+.grade-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0;
+  max-height: 190px;
+  overflow: auto;
+  background: var(--ws-field);
+}
+.grade-list li {
+  font-size: 11px;
+  color: var(--ws-secondary);
+  padding: 2px 4px;
+}
+.grade-list li button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-align: left;
+}
+.grade-list li small {
+  margin-left: auto;
+}
+.grade-name input {
+  flex: 1;
+  min-width: 50px;
+  background: var(--ws-field);
+  color: inherit;
+  border: 1px solid var(--ws-line);
+  padding: 4px;
+}
+.grade-wheels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.grade-wheel {
+  min-width: 0;
+  text-align: center;
+  border: 1px solid var(--ws-line);
+  padding: 4px;
+}
+.grade-wheel strong {
+  font-size: 11px;
+}
+.grade-wheel-pad {
+  position: relative;
+  margin: 4px auto;
+  width: min(100%, 77px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  touch-action: none;
+  cursor: crosshair;
+  background:
+    radial-gradient(circle at center, #888 0%, #8885 50%, transparent 92%),
+    conic-gradient(
+      from 90deg,
+      #e56864,
+      #a55ed1,
+      #5779ca,
+      #5cc3c2,
+      #76c967,
+      #b4bb67,
+      #e56864
+    );
+}
+.grade-wheel-pad::before,
+.grade-wheel-pad::after {
+  content: "";
+  position: absolute;
+  background: #ffffff45;
+}
+.grade-wheel-pad::before {
+  left: 50%;
+  width: 1px;
+  top: 0;
+  bottom: 0;
+}
+.grade-wheel-pad::after {
+  top: 50%;
+  height: 1px;
+  left: 0;
+  right: 0;
+}
+.grade-wheel-pad i {
+  position: absolute;
+  z-index: 1;
+  width: 7px;
+  height: 7px;
+  transform: translate(-50%, -50%);
+  border: 1.5px solid white;
+  box-shadow: 0 0 1px #000;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.grade-curve {
+  width: 100%;
+  height: 140px;
+  background: #17191d;
+  border: 1px solid #41474f;
+  touch-action: none;
+  cursor: crosshair;
+  overflow: visible;
+}
+.grade-axes {
+  font-size: 10px;
+  color: var(--ws-secondary);
+}
+.grade-connections,
+.cha-grade-editor details {
+  margin: 5px 0;
+}
+.grade-pick-status {
+  background: var(--ws-panel);
+  padding: 4px 6px;
+}
+.cha-grade-picking {
+  cursor: crosshair !important;
+}
+.grade-wire-status {
+  color: var(--ws-selected);
+  font-size: 10px;
+}
+.cha-grade-editor label:has(> input[type="checkbox"]) {
+  display: flex;
+  gap: 5px;
+}
+
+.grade-window-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 14;
+  pointer-events: none;
+  touch-action: none;
+}
+.grade-window-overlay polygon {
+  fill: none;
+  stroke: #ffd780;
+  stroke-width: 1.5px;
+}
+.grade-window-overlay .inner {
+  stroke-dasharray: 5 3;
+  opacity: 0.76;
+}
+.grade-window-overlay circle {
+  fill: #35312b;
+  stroke: #ffd780;
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+  pointer-events: all;
+  cursor: grab;
+}
+.ve-look-library { margin:6px 0; border-bottom:1px solid var(--ws-line); padding:5px 0; }
+.ve-look-library summary {cursor:pointer; padding:5px 2px; color:var(--ws-secondary);}
+.ve-look-library label {display:flex; align-items:center; gap:8px; padding:3px 0;}
+.ve-look-library label select,.ve-look-library label input:not([type=checkbox]) {min-width:0; flex:1;}
+.ve-look-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:5px;margin:7px 0;}
+.ve-look-grid button {overflow:hidden;display:flex;flex-direction:column;gap:3px;align-items:center;}
+.ve-look-grid img {width:100%;height:54px;object-fit:contain;background:#15191d;}
+.ve-look-grid [aria-pressed=true] {outline:1px solid var(--ws-selection-edge);}
+}

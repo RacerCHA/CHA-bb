@@ -1,0 +1,122 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-production {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  color: var(--ws-text);
+  font: inherit;
+}
+.cha-production fieldset {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.cha-production section {
+  border-top: 1px solid var(--ws-line);
+  padding: 11px 10px;
+  display: grid;
+  gap: 7px;
+}
+.cha-production h3,
+.cha-production h4 {
+  font-size: 13px;
+  margin: 2px 0 6px;
+}
+.cha-production label {
+  display: grid;
+  gap: 4px;
+  color: var(--ws-secondary);
+  font-size: 12px;
+}
+.cha-production select,
+.cha-production input:not([type="checkbox"]),
+.cha-production textarea {
+  width: 100%;
+  color: inherit;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-field);
+  padding: 5px;
+  box-sizing: border-box;
+  min-width: 0;
+  font: inherit;
+}
+.cha-production button {
+  font: inherit;
+  cursor: pointer;
+}
+.cha-production textarea {
+  min-height: 41px;
+  resize: vertical;
+}
+.cha-production .cha-studio-nav {
+  padding: 8px 10px;
+  font-weight: 600;
+}
+.cha-production nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.cha-production [aria-pressed="true"] {
+  color: var(--ws-selected);
+  border-color: var(--ws-selection-edge);
+}
+.cha-board-shots {
+  display: flex;
+  gap: 5px;
+  overflow: auto;
+}
+.cha-board-shots button {
+  min-width: 90px;
+  display: grid;
+  text-align: left;
+}
+.cha-board-shots img {
+  width: 80px;
+  height: 44px;
+  object-fit: cover;
+}
+.cha-production-pair,
+.cha-frame-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.cha-frame-pair figure {
+  margin: 0;
+}
+.cha-frame-pair img {
+  width: 100%;
+}
+.cha-frame-pair small {
+  grid-column: span 2;
+}
+.cha-production [role="alert"] {
+  color: var(--ws-error);
+  margin: 4px 10px;
+}
+.cha-production a {
+  color: var(--ws-selected);
+}
+.cha-production small {
+  overflow-wrap: anywhere;
+}
+.cha-production details > summary {
+  cursor: pointer;
+}
+.cha-ref-monitor {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0;
+}
+.cha-ref-monitor video,
+.cha-ref-monitor img {
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  background: #060c10;
+}
+}

@@ -1,0 +1,12 @@
+SetFactory("OpenCASCADE");
+Box(1) = {0,0,0,40,8,4};
+eps = 0.00001;
+x0() = Surface In BoundingBox{-eps,-eps,-eps,eps,8+eps,4+eps};
+x1() = Surface In BoundingBox{40-eps,-eps,-eps,40+eps,8+eps,4+eps};
+y0() = Surface In BoundingBox{-eps,-eps,-eps,40+eps,eps,4+eps};
+z0() = Surface In BoundingBox{-eps,-eps,-eps,40+eps,8+eps,eps};
+Physical Surface("left") = {x0()};
+Physical Surface("right") = {x1()};
+Physical Surface("sym_y") = {y0()};
+Physical Surface("sym_z") = {z0()};
+Physical Volume("solid") = {1};

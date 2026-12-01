@@ -1,0 +1,17 @@
+{
+  "id":"split-tube-clamp",
+  "units":"mm",
+  "note":"Условный пример геометрии для трубы Ø20 мм. Размеры не сняты с оборудования пользователя.",
+  "tube_od":20,
+  "bore_diameter_correction":0,
+  "breadth_along_tube":18,
+  "across_bolts":44,
+  "height":28,
+  "split_gap":0.6,
+  "bolt_pitch":31,
+  "screw_clearance_diameter":4.4,
+  "washer_pocket_diameter":10.2,
+  "washer_pocket_depth":3.5,
+  "insert_pilot_diameter":5.4,
+  "insert_pilot_depth":6.8
+}

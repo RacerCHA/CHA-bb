@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "units": "mm",
+  "paths_relative_to": "skill root",
+  "records": [
+    {
+      "id": "split-tube-clamp",
+      "use": "Разъёмный двухчастный хомут вокруг круглой трубы, два M4. Труба идёт вдоль X.",
+      "parameters": {
+        "example": "assets/nodes/tube-clamp-example.json",
+        "actual_tube_od": null,
+        "example_tube_od": 20,
+        "bore_diameter_correction": 0
+      },
+      "limits": "Фактические диаметр, покрытие и нагрузку следует брать с целевой трубы. Для примера не задано усилие затяжки или допустимая нагрузка.",
+      "sources": [
+        "references/fabrication.md"
+      ]
+    },
+    {
+      "id": "heat-inserts",
+      "use": "Термовставки пользователя в междетальных соединениях, монтаж заподлицо.",
+      "parameters": {
+        "M3": {
+          "od": 4.5,
+          "length": 5,
+          "pilot_diameter": 4.0,
+          "pilot_depth": 5.6
+        },
+        "M4": {
+          "od": 6,
+          "length": 6,
+          "pilot_diameter": 5.4,
+          "pilot_depth": 6.8
+        }
+      },
+      "limits": "Применимо к указанным вставкам. Для винта рассчитывать фактическое перекрытие резьбы и запас до дна. Поправка размеров конкретного процесса не измерена.",
+      "sources": [
+        "references/fabrication.md"
+      ]
+    }
+  ]
+}

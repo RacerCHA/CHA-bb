@@ -1,0 +1,58 @@
+{
+  "name": "bb-plugin-cha-video-editor",
+  "private": true,
+  "version": "0.6.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "CHA-Video-Editor",
+    "description": "Монтажная с многодорожечным таймлайном, общим проектом и тредом монтажёра CHA-ve.",
+    "branding": {
+      "icon": "./assets/mark.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": [
+      "skills"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "bb plugin build .",
+    "setup:otio": "sh scripts/setup-otio.sh",
+    "setup:compositor": "sh scripts/setup-compositor.sh"
+  },
+  "dependencies": {
+    "@hyperframes/core": "0.9.7",
+    "@hyperframes/parsers": "0.9.7",
+    "@hyperframes/sdk": "0.9.7",
+    "@hyperframes/studio-server": "0.9.7",
+    "@resvg/resvg-wasm": "^2.6.2",
+    "css-tree": "3.1.0",
+    "esbuild": "0.28.2",
+    "htmlparser2": "10.1.0",
+    "jszip": "3.10.2",
+    "linkedom": "0.18.12",
+    "lucide-react": "^1.81.0",
+    "opentype.js": "^1.3.4",
+    "parse5": "7.3.0",
+    "postcss": "8.5.8",
+    "pptxgenjs": "4.0.1",
+    "puppeteer-core": "25.16.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/css-tree": "2.3.11",
+    "@types/node": "^22.0.0",
+    "@types/opentype.js": "^1.3.8",
+    "@types/react": "^19.0.0",
+    "diff": "9.0.0",
+    "hono": "^4.11.9",
+    "typescript": "^5.7.0"
+  }
+}

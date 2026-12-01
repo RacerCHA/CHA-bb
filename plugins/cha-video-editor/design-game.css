@@ -1,0 +1,251 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-dg {
+  --dg-line: var(--ws-line);
+  --dg-ink: var(--ws-text);
+  --dg-muted: var(--ws-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: var(--ws-panel);
+  color: var(--dg-ink);
+  font: 13px/1.45 var(--ws-font);
+  min-width: 0;
+}
+.cha-dg-expanded {
+  position: fixed;
+  z-index: 80;
+  inset: 54px 22px 22px 22px;
+  border: 1px solid var(--dg-line);
+  border-radius: 12px;
+  box-shadow: none;
+  overflow: auto;
+  padding: 20px;
+}
+.cha-dg-bar,
+.cha-dg-bar nav,
+.cha-dg-actions,
+.cha-dg-tabs,
+.cha-dg-heading {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cha-dg-bar {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--dg-line);
+  padding-bottom: 10px;
+}
+.cha-dg button,
+.cha-dg input,
+.cha-dg select,
+.cha-dg textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--ws-field);
+  border: 1px solid var(--dg-line);
+  border-radius: 6px;
+  padding: 5px 8px;
+  max-width: 100%;
+}
+.cha-dg button {
+  cursor: pointer;
+}
+.cha-dg button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.cha-dg button[aria-pressed="true"] {
+  color: var(--ws-selected);
+  border-color: var(--ws-selection-edge);
+  background: var(--ws-selection);
+}
+.cha-dg input[type="checkbox"] {
+  width: auto;
+}
+.cha-dg label {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: var(--dg-muted);
+  margin: 4px 0;
+}
+.cha-dg label textarea,
+.cha-dg label input:not([type="checkbox"]),
+.cha-dg label select {
+  flex: 1;
+  min-width: 90px;
+}
+.cha-dg textarea {
+  min-height: 48px;
+}
+.cha-dg h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+.cha-dg small {
+  font-size: 11px;
+  color: var(--dg-muted);
+  display: block;
+}
+.cha-dg a {
+  color: var(--ws-selected);
+}
+.cha-dg p {
+  margin: 5px 0;
+}
+.cha-dg .cha-dg-error {
+  background: color-mix(in srgb, var(--ws-error) 9%, var(--ws-ground));
+  border-radius: 6px;
+  padding: 7px;
+  color: var(--ws-error);
+  white-space: pre-wrap;
+}
+.cha-dg-home {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+}
+.cha-dg-expanded .cha-dg-home {
+  grid-template-columns: 1fr minmax(240px, 370px);
+}
+.cha-dg-home form,
+.cha-dg-versions article,
+.cha-dg-reviews article {
+  border: 1px solid var(--dg-line);
+  border-radius: 7px;
+  padding: 12px;
+  display: grid;
+  gap: 6px;
+}
+.cha-dg-library {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 9px 0;
+}
+.cha-dg .cha-dg-doc {
+  text-align: left;
+  min-height: 64px;
+  padding: 10px;
+}
+.cha-dg-source {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cha-dg textarea[aria-label="Редактор исходника"] {
+  font:
+    12px/1.5 ui-monospace,
+    monospace;
+  width: 100%;
+  min-height: 260px;
+  tab-size: 2;
+  color: var(--ws-secondary);
+}
+.cha-dg-expanded textarea[aria-label="Редактор исходника"] {
+  min-height: 50vh;
+}
+.cha-dg-bay {
+  height: 310px;
+  min-height: 140px;
+  background: #090c10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--dg-line);
+  overflow: auto;
+}
+.cha-dg-expanded .cha-dg-bay {
+  height: clamp(290px, 55vh, 840px);
+}
+.cha-dg-bay:fullscreen {
+  height: 100vh;
+}
+.cha-dg-port {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform-origin: top left;
+  overflow: hidden;
+}
+.cha-dg-port iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: white;
+}
+.cha-dg-draw {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.cha-dg-draw.edit {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+}
+.cha-dg-draw rect,
+.cha-dg-draw polyline {
+  stroke: var(--ws-active);
+  stroke-width: 3;
+  fill: var(--ws-active);
+  fill-opacity: 0.15;
+  vector-effect: non-scaling-stroke;
+}
+.cha-dg-draw polyline {
+  fill: none;
+}
+.cha-dg-reviews,
+.cha-dg-versions,
+.cha-dg-result {
+  display: grid;
+  gap: 8px;
+}
+.cha-dg-reviews .cha-dg-jump {
+  justify-self: start;
+}
+.cha-dg-result {
+  padding: 10px;
+  border-left: 2px solid var(--ws-line);
+  background: color-mix(in srgb, var(--ws-success) 8%, var(--ws-ground));
+}
+.cha-dg-heading strong {
+  font-size: 15px;
+}
+.cha-dg-tabs {
+  border-bottom: 1px solid var(--dg-line);
+  padding-bottom: 10px;
+}
+.cha-dg details {
+  margin: 6px 0;
+  border-top: 1px solid var(--dg-line);
+  padding: 8px 0;
+}
+.cha-dg details summary {
+  cursor: pointer;
+  color: var(--dg-muted);
+}
+.cha-dg details article {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--dg-line);
+}
+.cha-dg details pre {
+  max-height: 240px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cha-dg-thumb {
+  display: block;
+  width: 100%;
+  max-height: 100px;
+  object-fit: cover;
+  margin-bottom: 6px;
+  border-radius: 8px;
+}
+}

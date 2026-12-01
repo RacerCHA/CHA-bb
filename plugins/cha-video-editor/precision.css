@@ -1,0 +1,211 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+  .cha-ve-tool-select {
+    height: 25px;
+    padding: 1px 3px;
+    max-width: 82px;
+    color: var(--ws-text);
+  }
+  .cha-ve-precision {
+    min-height: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    background: var(--ws-panel);
+  }
+  .cha-ve-precision header,
+  .cha-ve-transition-editor header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 8px;
+    color: var(--ws-text);
+  }
+  .cha-ve-precision header span,
+  .cha-ve-precision > small {
+    color: var(--ws-secondary);
+    font-size: 10px;
+  }
+  .cha-ve-precision header button,
+  .cha-ve-transition-editor header button {
+    margin-left: auto;
+  }
+  .cha-ve-precision button,
+  .cha-ve-links button,
+  .cha-ve-transition-editor button {
+    background: var(--ws-panel);
+    color: var(--ws-text);
+    border: 1px solid var(--ws-line);
+    border-radius: 6px;
+    padding: 3px 7px;
+    font-size: 11px;
+  }
+  .cha-ve-boundaries {
+    min-height: 65px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--ws-field);
+  }
+  .cha-ve-boundary {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    background: #111215;
+  }
+  .cha-ve-boundary > div {
+    min-height: 0;
+    flex: 1;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    color: #8d8f9b;
+  }
+  .cha-ve-boundary img,
+  .cha-ve-boundary video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    object-fit: contain;
+  }
+  .cha-ve-boundary i {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #f58774;
+  }
+  .cha-ve-boundary figcaption {
+    padding: 3px 5px;
+    background: var(--ws-panel);
+    display: flex;
+    gap: 4px;
+    justify-content: space-between;
+    color: var(--ws-text);
+    font-size: 10px;
+  }
+  .cha-ve-boundary figcaption span {
+    font: 10px var(--ce-mono);
+  }
+  .cha-ve-trim-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding: 5px;
+  }
+  .cha-ve-trim-controls input {
+    width: 60px;
+    text-align: right;
+  }
+  .cha-ve-trim-controls select {
+    max-width: 120px;
+  }
+  .cha-ve-precision > small {
+    padding: 0 6px 4px;
+    text-align: center;
+  }
+  .cha-ve-precision button.cha-ve-commit {
+    background: var(--ws-head);
+    color: var(--ws-text);
+  }
+  .cha-ve-transition-editor {
+    display: grid;
+    gap: 5px;
+    border-block: 1px solid var(--ce-line);
+    padding: 5px 0;
+  }
+  .cha-ve-transition-editor header {
+    padding: 0;
+  }
+  .cha-ve-transition-editor label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .cha-ve-transition-editor select,
+  .cha-ve-transition-editor input {
+    width: 64%;
+    min-width: 0;
+    padding: 2px 3px;
+  }
+  .cha-ve-transition-editor small,
+  .cha-ve-links small {
+    color: var(--ws-secondary);
+    font-size: 10px;
+  }
+  .cha-ve-transition-editor > div,
+  .cha-ve-links > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .cha-ve-links select {
+    width: 100%;
+  }
+  .cha-ve-cut-transition {
+    position: absolute;
+    bottom: 3px;
+    height: 14px;
+    z-index: 4;
+    display: flex;
+    align-items: stretch;
+    background: repeating-linear-gradient(
+      135deg,
+      #493849 0px,
+      #493849 3px,
+      #5a405b 3px,
+      #5a405b 6px
+    );
+    border: 1px solid #b591b4;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .cha-ve-cut-transition.chosen {
+    border-color: var(--ws-selection-edge);
+  }
+  .cha-ve-cut-transition button {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #ffebff;
+    font-size: 9px;
+    padding: 0 3px;
+  }
+  .cha-ve-cut-transition i {
+    position: absolute;
+    inset-block: 0;
+    width: 4px;
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .cha-ve-cut-transition i.in {
+    left: 0;
+  }
+  .cha-ve-cut-transition i.out {
+    right: 0;
+  }
+  @container (max-width:550px) {
+    .cha-ve-tool-select {
+      max-width: 55px;
+      font-size: 10px !important;
+    }
+    .cha-ve-boundary figcaption {
+      flex-wrap: wrap;
+    }
+    .cha-sequence-bar {
+      gap: 1px;
+    }
+    .cha-sequence-bar .cha-zoom input {
+      display: none;
+    }
+  }
+}

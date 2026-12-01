@@ -1,0 +1,1738 @@
+{
+  "scenarioDefinitions": [
+    {
+      "id": "motion-full-chain",
+      "category": "topic",
+      "title": "Idea to Motion Film",
+      "subtitle": "Storyboard, animated film, soundtrack, and social posts from one brief",
+      "description": "Turn a rough idea into a planned storyboard, editable motion film, matched soundtrack, and ready-to-share social posts.",
+      "badge": "Top",
+      "icon": "movie-line",
+      "links": [
+        "motion-studio",
+        "template-library",
+        "skills"
+      ],
+      "briefFields": [
+        {
+          "id": "idea",
+          "label": "Core idea",
+          "kind": "textarea",
+          "required": true,
+          "placeholder": "Describe what you want to create and the outcome you want.",
+          "maxLength": 2000
+        },
+        {
+          "id": "audience",
+          "label": "Audience",
+          "kind": "text",
+          "placeholder": "Who is this for?",
+          "maxLength": 200
+        },
+        {
+          "id": "tone",
+          "label": "Copy tone",
+          "kind": "select",
+          "options": [
+            {
+              "id": "bold",
+              "label": "Bold & direct"
+            },
+            {
+              "id": "friendly",
+              "label": "Friendly"
+            },
+            {
+              "id": "premium",
+              "label": "Premium"
+            },
+            {
+              "id": "playful",
+              "label": "Playful"
+            },
+            {
+              "id": "informative",
+              "label": "Informative"
+            }
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Copy language",
+          "kind": "select",
+          "options": [
+            {
+              "id": "en",
+              "label": "English"
+            },
+            {
+              "id": "zh-CN",
+              "label": "Simplified Chinese"
+            }
+          ]
+        },
+        {
+          "id": "brandName",
+          "label": "Brand name",
+          "kind": "text",
+          "placeholder": "Optional brand or studio name",
+          "maxLength": 120
+        },
+        {
+          "id": "concept",
+          "label": "Film concept",
+          "kind": "text",
+          "placeholder": "A crisp product reveal with kinetic typography",
+          "maxLength": 300
+        },
+        {
+          "id": "durationSeconds",
+          "label": "Duration",
+          "kind": "select",
+          "options": [
+            {
+              "id": "15",
+              "label": "15s"
+            },
+            {
+              "id": "30",
+              "label": "30s"
+            },
+            {
+              "id": "60",
+              "label": "60s"
+            }
+          ]
+        },
+        {
+          "id": "aspect",
+          "label": "Aspect ratio",
+          "kind": "select",
+          "options": [
+            {
+              "id": "16:9",
+              "label": "16:9 Landscape"
+            },
+            {
+              "id": "9:16",
+              "label": "9:16 Vertical"
+            },
+            {
+              "id": "1:1",
+              "label": "1:1 Square"
+            }
+          ]
+        },
+        {
+          "id": "visualStyle",
+          "label": "Visual style",
+          "kind": "text",
+          "placeholder": "Editorial minimalism, bold lighting, clean type",
+          "maxLength": 300
+        }
+      ],
+      "steps": [
+        {
+          "id": "brief",
+          "type": "brief",
+          "title": "Brief",
+          "hint": "Define the film concept, audience, duration and visual direction.",
+          "icon": "file-text-line",
+          "accepts": [],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [],
+          "executionMode": "input",
+          "skills": [
+            {
+              "id": "openmotion-director",
+              "label": "Director Brief",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/director/start",
+              "role": "Creative direction and narrative structure"
+            },
+            {
+              "id": "openmotion-shot-breakdown",
+              "label": "Shot Breakdown",
+              "source": "library",
+              "role": "Scene-by-scene shot plan and pacing"
+            }
+          ]
+        },
+        {
+          "id": "storyboard",
+          "type": "image",
+          "title": "Storyboard",
+          "hint": "Generate or upload key storyboard frames to anchor the motion film.",
+          "icon": "image-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "image"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "model",
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Media Generation",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Storyboard frames and visual references"
+            }
+          ],
+          "scenes": [
+            "text-to-image"
+          ],
+          "promptTemplate": "Storyboard frame for {concept}: {visualStyle}, {aspect} composition"
+        },
+        {
+          "id": "motion-film",
+          "type": "video",
+          "title": "Motion film",
+          "hint": "Animate a clip from your storyboard or create an editable Motion Studio project.",
+          "icon": "movie-line",
+          "accepts": [
+            "image",
+            "audio"
+          ],
+          "produces": [
+            "video",
+            "motion"
+          ],
+          "dependsOn": [
+            "storyboard",
+            "soundtrack"
+          ],
+          "executionMode": "hybrid",
+          "skills": [
+            {
+              "id": "openmotion-storyboard-to-motion",
+              "label": "Storyboard to Motion",
+              "source": "library",
+              "role": "Turn storyboard frames into animated film"
+            },
+            {
+              "id": "openmotion-production",
+              "label": "Motion Production",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/production/start",
+              "role": "Editable composition, preview and export"
+            }
+          ],
+          "scenes": [
+            "image-to-video",
+            "text-to-video"
+          ],
+          "promptTemplate": "Motion film sequence for {concept}: {visualStyle}, {aspect}, {durationSeconds}s",
+          "motion": {
+            "templateSource": "motion",
+            "skills": [
+              "openmotion-storyboard-to-motion",
+              "openmotion-bubble-field"
+            ],
+            "defaultDurationSeconds": 15
+          }
+        },
+        {
+          "id": "soundtrack",
+          "type": "audio",
+          "title": "Soundtrack",
+          "hint": "Generate background music or voiceover, or upload an audio track.",
+          "icon": "music-2-line",
+          "accepts": [
+            "text"
+          ],
+          "produces": [
+            "audio"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "model",
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Audio & Music",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Soundtrack music and voiceover generation"
+            }
+          ],
+          "audioModes": [
+            "music",
+            "speech"
+          ],
+          "promptTemplate": "{tone} soundtrack for {concept}, {durationSeconds}s",
+          "optional": true
+        },
+        {
+          "id": "social",
+          "type": "social-pack",
+          "title": "Social posts",
+          "hint": "Draft platform-ready launch copy paired with your storyboard and film assets.",
+          "icon": "chat-1-line",
+          "accepts": [
+            "image",
+            "video",
+            "page"
+          ],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [
+            "motion-film"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Launch Copy",
+              "source": "library",
+              "role": "Platform-ready launch hooks and captions"
+            }
+          ],
+          "platforms": [
+            "x",
+            "instagram",
+            "tiktok",
+            "douyin",
+            "xiaohongshu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "category": "topic",
+      "title": "Interactive Code Animation",
+      "subtitle": "Live HTML/Canvas animation, cover stills, companion video, and posts",
+      "description": "Generate an interactive coded animation, pair it with cover stills and a companion video, then package social posts together.",
+      "badge": "New",
+      "icon": "sparkling-line",
+      "links": [
+        "model-hub:gemini-4",
+        "design-studio",
+        "motion-studio"
+      ],
+      "briefFields": [
+        {
+          "id": "idea",
+          "label": "Core idea",
+          "kind": "textarea",
+          "required": true,
+          "placeholder": "Describe what you want to create and the outcome you want.",
+          "maxLength": 2000
+        },
+        {
+          "id": "audience",
+          "label": "Audience",
+          "kind": "text",
+          "placeholder": "Who is this for?",
+          "maxLength": 200
+        },
+        {
+          "id": "tone",
+          "label": "Copy tone",
+          "kind": "select",
+          "options": [
+            {
+              "id": "bold",
+              "label": "Bold & direct"
+            },
+            {
+              "id": "friendly",
+              "label": "Friendly"
+            },
+            {
+              "id": "premium",
+              "label": "Premium"
+            },
+            {
+              "id": "playful",
+              "label": "Playful"
+            },
+            {
+              "id": "informative",
+              "label": "Informative"
+            }
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Copy language",
+          "kind": "select",
+          "options": [
+            {
+              "id": "en",
+              "label": "English"
+            },
+            {
+              "id": "zh-CN",
+              "label": "Simplified Chinese"
+            }
+          ]
+        },
+        {
+          "id": "brandName",
+          "label": "Brand name",
+          "kind": "text",
+          "placeholder": "Optional brand or studio name",
+          "maxLength": 120
+        },
+        {
+          "id": "concept",
+          "label": "Animation concept",
+          "kind": "text",
+          "placeholder": "Reactive neon particle ribbon spelling the launch headline",
+          "maxLength": 300
+        },
+        {
+          "id": "codeStyle",
+          "label": "Code animation style",
+          "kind": "select",
+          "options": [
+            {
+              "id": "art-animation",
+              "label": "Art animation"
+            },
+            {
+              "id": "product-film",
+              "label": "Product film"
+            },
+            {
+              "id": "explainer",
+              "label": "Explainer"
+            },
+            {
+              "id": "3d-scene",
+              "label": "3D scene"
+            },
+            {
+              "id": "game-interactive",
+              "label": "Interactive game"
+            }
+          ]
+        },
+        {
+          "id": "durationSeconds",
+          "label": "Duration",
+          "kind": "select",
+          "options": [
+            {
+              "id": "15",
+              "label": "15s"
+            },
+            {
+              "id": "30",
+              "label": "30s"
+            },
+            {
+              "id": "60",
+              "label": "60s"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "brief",
+          "type": "brief",
+          "title": "Brief",
+          "hint": "Describe the code animation concept, check Gemini availability and browse examples.",
+          "icon": "file-text-line",
+          "accepts": [],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [],
+          "executionMode": "input",
+          "skills": [
+            {
+              "id": "openmotion-director",
+              "label": "Creative Direction",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/director/start",
+              "role": "Visual concept, rhythm and art direction"
+            }
+          ]
+        },
+        {
+          "id": "code-animation",
+          "type": "web-page",
+          "title": "Code animation",
+          "hint": "Create an interactive web animation, or let your Agent write custom Gemini code.",
+          "icon": "code-s-slash-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "page"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-design",
+              "label": "Interactive HTML & Canvas",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/design/start",
+              "role": "Self-contained HTML/CSS/Canvas animation"
+            },
+            {
+              "id": "openmotion-aurora-gradient",
+              "label": "Aurora Gradient",
+              "source": "library",
+              "role": "Luminous neon glow and shader-style gradients"
+            }
+          ],
+          "page": {
+            "recipe": "code-animation",
+            "designScenario": "live-artifact",
+            "templates": [
+              "live-artifact",
+              "webgl-neon-grid",
+              "webgl-particle-galaxy",
+              "webgl-experience"
+            ],
+            "mode": "both"
+          }
+        },
+        {
+          "id": "stills",
+          "type": "image",
+          "title": "Key stills",
+          "hint": "Generate or upload cover stills to complement the coded animation.",
+          "icon": "image-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "image"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "model",
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Key Stills",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "High-impact posters and visual frames"
+            }
+          ],
+          "scenes": [
+            "text-to-image"
+          ],
+          "promptTemplate": "Neon key still for {concept}, {codeStyle} visual direction, high contrast studio composition"
+        },
+        {
+          "id": "film",
+          "type": "video",
+          "title": "Film & motion",
+          "hint": "Turn your stills into a video cut or open an editable Motion project.",
+          "icon": "clapperboard-line",
+          "accepts": [
+            "image",
+            "audio"
+          ],
+          "produces": [
+            "video",
+            "motion"
+          ],
+          "dependsOn": [
+            "stills"
+          ],
+          "executionMode": "hybrid",
+          "skills": [
+            {
+              "id": "openmotion-bubble-field",
+              "label": "Bubble Field",
+              "source": "library",
+              "role": "Procedural floating light and particle motion"
+            },
+            {
+              "id": "openmotion-neon-outline-type",
+              "label": "Neon Outline Type",
+              "source": "library",
+              "role": "Kinetic glowing headline typography"
+            },
+            {
+              "id": "openmotion-production",
+              "label": "Motion Production",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/production/start",
+              "role": "Editable timeline assembly and MP4 export"
+            }
+          ],
+          "scenes": [
+            "image-to-video",
+            "text-to-video"
+          ],
+          "promptTemplate": "Fluid motion sequence for {concept} in {codeStyle} style, {durationSeconds}s",
+          "motion": {
+            "templateSource": "motion",
+            "skills": [
+              "openmotion-storyboard-to-motion",
+              "openmotion-neon-outline-type"
+            ],
+            "defaultDurationSeconds": 15
+          }
+        },
+        {
+          "id": "social",
+          "type": "social-pack",
+          "title": "Social posts",
+          "hint": "Write launch posts highlighting the live animation and companion film.",
+          "icon": "chat-1-line",
+          "accepts": [
+            "image",
+            "video",
+            "page"
+          ],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [
+            "code-animation",
+            "film"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Social Copy",
+              "source": "library",
+              "role": "Launch captions tailored per channel"
+            }
+          ],
+          "platforms": [
+            "x",
+            "instagram",
+            "tiktok",
+            "douyin",
+            "xiaohongshu",
+            "linkedin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-full-chain",
+      "category": "topic",
+      "title": "Landing Page & Launch Kit",
+      "subtitle": "Landing page, custom hero visuals, promo video, and launch posts",
+      "description": "Build a responsive landing page with embedded hero visuals, turn them into a launch promo video, and draft channel-ready posts.",
+      "badge": "New",
+      "icon": "layout-line",
+      "links": [
+        "design-studio",
+        "motion-studio",
+        "template-library"
+      ],
+      "briefFields": [
+        {
+          "id": "idea",
+          "label": "Core idea",
+          "kind": "textarea",
+          "required": true,
+          "placeholder": "Describe what you want to create and the outcome you want.",
+          "maxLength": 2000
+        },
+        {
+          "id": "audience",
+          "label": "Audience",
+          "kind": "text",
+          "placeholder": "Who is this for?",
+          "maxLength": 200
+        },
+        {
+          "id": "tone",
+          "label": "Copy tone",
+          "kind": "select",
+          "options": [
+            {
+              "id": "bold",
+              "label": "Bold & direct"
+            },
+            {
+              "id": "friendly",
+              "label": "Friendly"
+            },
+            {
+              "id": "premium",
+              "label": "Premium"
+            },
+            {
+              "id": "playful",
+              "label": "Playful"
+            },
+            {
+              "id": "informative",
+              "label": "Informative"
+            }
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Copy language",
+          "kind": "select",
+          "options": [
+            {
+              "id": "en",
+              "label": "English"
+            },
+            {
+              "id": "zh-CN",
+              "label": "Simplified Chinese"
+            }
+          ]
+        },
+        {
+          "id": "brandName",
+          "label": "Brand name",
+          "kind": "text",
+          "placeholder": "Optional brand or studio name",
+          "maxLength": 120
+        },
+        {
+          "id": "productName",
+          "label": "Product name",
+          "kind": "text",
+          "required": true,
+          "placeholder": "Name of the product or project",
+          "maxLength": 120
+        },
+        {
+          "id": "valueProps",
+          "label": "Key value props",
+          "kind": "list",
+          "placeholder": "Add up to 5 concrete benefits",
+          "maxLength": 240
+        },
+        {
+          "id": "cta",
+          "label": "Primary call to action",
+          "kind": "text",
+          "placeholder": "Start free trial",
+          "maxLength": 80
+        },
+        {
+          "id": "visualStyle",
+          "label": "Visual style",
+          "kind": "text",
+          "placeholder": "Warm daylight photography, crisp editorial grid",
+          "maxLength": 300
+        },
+        {
+          "id": "pageUrl",
+          "label": "Destination URL",
+          "kind": "url",
+          "placeholder": "https://example.com",
+          "maxLength": 500
+        }
+      ],
+      "steps": [
+        {
+          "id": "brief",
+          "type": "brief",
+          "title": "Brief",
+          "hint": "Capture your product story, value propositions, CTA and visual direction.",
+          "icon": "file-text-line",
+          "accepts": [],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [],
+          "executionMode": "input",
+          "skills": [
+            {
+              "id": "openmotion-design",
+              "label": "Design Brief",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/design/start",
+              "role": "Page hierarchy, sections and UX structure"
+            }
+          ]
+        },
+        {
+          "id": "landing-page",
+          "type": "web-page",
+          "title": "Landing page",
+          "hint": "Describe your page, pick a starter layout, or connect an existing page.",
+          "icon": "layout-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "page"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-design-styles",
+              "label": "Design Styles",
+              "source": "library",
+              "role": "Cohesive visual tokens, typography and layout"
+            }
+          ],
+          "page": {
+            "recipe": "landing",
+            "designScenario": "prototype",
+            "templates": [
+              "saas-landing",
+              "kami-landing",
+              "waitlist-page",
+              "pricing-page"
+            ],
+            "mode": "create"
+          }
+        },
+        {
+          "id": "page-images",
+          "type": "image",
+          "title": "Page images",
+          "hint": "Generate, edit or upload hero and gallery visuals for your landing page.",
+          "icon": "image-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "image"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "model",
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Hero & Product Visuals",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Generate and edit hero photography"
+            }
+          ],
+          "scenes": [
+            "text-to-image",
+            "image-edit",
+            "remove-background",
+            "relight"
+          ],
+          "promptTemplate": "Hero image for {productName}: {valueProps}, {visualStyle}"
+        },
+        {
+          "id": "embed-images",
+          "type": "web-page",
+          "title": "Embed images",
+          "hint": "Place your chosen visuals right into your landing page.",
+          "icon": "file-image-line",
+          "accepts": [
+            "image",
+            "page"
+          ],
+          "produces": [
+            "page"
+          ],
+          "dependsOn": [
+            "landing-page",
+            "page-images"
+          ],
+          "executionMode": "direct",
+          "skills": [
+            {
+              "id": "openmotion-design",
+              "label": "Asset Embedding",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/design/start",
+              "role": "Embed pinned images into responsive HTML"
+            }
+          ],
+          "page": {
+            "recipe": "landing",
+            "designScenario": "prototype",
+            "templates": [
+              "saas-landing",
+              "kami-landing",
+              "waitlist-page",
+              "pricing-page"
+            ],
+            "mode": "embed",
+            "linkedStepId": "landing-page"
+          }
+        },
+        {
+          "id": "promo-video",
+          "type": "video",
+          "title": "Promo video",
+          "hint": "Animate your hero image or start an editable Motion launch video.",
+          "icon": "clapperboard-line",
+          "accepts": [
+            "image",
+            "audio"
+          ],
+          "produces": [
+            "video",
+            "motion"
+          ],
+          "dependsOn": [
+            "page-images"
+          ],
+          "executionMode": "hybrid",
+          "skills": [
+            {
+              "id": "openmotion-website-launch",
+              "label": "Website Launch Film",
+              "source": "library",
+              "role": "Product and landing-page launch animation"
+            },
+            {
+              "id": "openmotion-storyboard-to-motion",
+              "label": "Storyboard to Motion",
+              "source": "library",
+              "role": "Animate hero visuals into a promo clip"
+            }
+          ],
+          "scenes": [
+            "image-to-video",
+            "text-to-video"
+          ],
+          "promptTemplate": "Launch promo video for {productName}: {valueProps}, {visualStyle}",
+          "motion": {
+            "templateSource": "motion",
+            "skills": [
+              "openmotion-website-launch",
+              "openmotion-storyboard-to-motion"
+            ],
+            "defaultDurationSeconds": 15
+          }
+        },
+        {
+          "id": "social",
+          "type": "social-pack",
+          "title": "Social posts",
+          "hint": "Draft launch posts referencing your landing page and visuals.",
+          "icon": "chat-1-line",
+          "accepts": [
+            "image",
+            "video",
+            "page"
+          ],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [
+            "embed-images",
+            "promo-video"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Launch Copy",
+              "source": "library",
+              "role": "Channel-ready launch posts and hooks"
+            }
+          ],
+          "platforms": [
+            "x",
+            "instagram",
+            "tiktok",
+            "douyin",
+            "xiaohongshu",
+            "linkedin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-friday",
+      "category": "campaign",
+      "title": "Black Friday Promo Kit",
+      "subtitle": "Product photos, conversion sale page, 30s promo video, and social posts",
+      "description": "Produce studio product shots, embed them into a Black Friday sale page, build a 30-second promo film, and draft countdown posts.",
+      "badge": "Hot",
+      "icon": "flashlight-line",
+      "links": [
+        "black-friday-collection",
+        "design-studio",
+        "motion-studio",
+        "template-library",
+        "skills"
+      ],
+      "briefFields": [
+        {
+          "id": "idea",
+          "label": "Core idea",
+          "kind": "textarea",
+          "required": true,
+          "placeholder": "Describe what you want to create and the outcome you want.",
+          "maxLength": 2000
+        },
+        {
+          "id": "audience",
+          "label": "Audience",
+          "kind": "text",
+          "placeholder": "Who is this for?",
+          "maxLength": 200
+        },
+        {
+          "id": "tone",
+          "label": "Copy tone",
+          "kind": "select",
+          "options": [
+            {
+              "id": "bold",
+              "label": "Bold & direct"
+            },
+            {
+              "id": "friendly",
+              "label": "Friendly"
+            },
+            {
+              "id": "premium",
+              "label": "Premium"
+            },
+            {
+              "id": "playful",
+              "label": "Playful"
+            },
+            {
+              "id": "informative",
+              "label": "Informative"
+            }
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Copy language",
+          "kind": "select",
+          "options": [
+            {
+              "id": "en",
+              "label": "English"
+            },
+            {
+              "id": "zh-CN",
+              "label": "Simplified Chinese"
+            }
+          ]
+        },
+        {
+          "id": "brandName",
+          "label": "Brand name",
+          "kind": "text",
+          "placeholder": "Optional brand or studio name",
+          "maxLength": 120
+        },
+        {
+          "id": "productName",
+          "label": "Product name",
+          "kind": "text",
+          "required": true,
+          "placeholder": "Holiday Weekender Tote",
+          "maxLength": 120
+        },
+        {
+          "id": "productDescription",
+          "label": "Product details",
+          "kind": "textarea",
+          "placeholder": "Materials, standout features and why shoppers buy it",
+          "maxLength": 1200
+        },
+        {
+          "id": "originalPrice",
+          "label": "Original price",
+          "kind": "price",
+          "placeholder": "$129",
+          "maxLength": 40
+        },
+        {
+          "id": "salePrice",
+          "label": "Sale price",
+          "kind": "price",
+          "placeholder": "$79",
+          "maxLength": 40
+        },
+        {
+          "id": "discountPercent",
+          "label": "Discount",
+          "kind": "text",
+          "placeholder": "40% OFF",
+          "maxLength": 40
+        },
+        {
+          "id": "promoCode",
+          "label": "Promo code",
+          "kind": "text",
+          "placeholder": "BF40",
+          "maxLength": 40
+        },
+        {
+          "id": "saleWindow",
+          "label": "Sale window",
+          "kind": "text",
+          "placeholder": "Nov 27 – Dec 1",
+          "maxLength": 120
+        },
+        {
+          "id": "cta",
+          "label": "Call to action",
+          "kind": "text",
+          "placeholder": "Shop the Black Friday offer",
+          "maxLength": 80
+        }
+      ],
+      "steps": [
+        {
+          "id": "brief",
+          "type": "brief",
+          "title": "Brief",
+          "hint": "Set your product details, Black Friday pricing, promo code and campaign dates.",
+          "icon": "file-text-line",
+          "accepts": [],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [],
+          "executionMode": "input",
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Campaign Script",
+              "source": "library",
+              "role": "Offer positioning, hooks and conversion copy"
+            }
+          ]
+        },
+        {
+          "id": "product-images",
+          "type": "image",
+          "title": "Product images",
+          "hint": "Generate, relight, clean up or upload studio product photography.",
+          "icon": "image-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "image"
+          ],
+          "dependsOn": [
+            "brief"
+          ],
+          "executionMode": "model",
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Studio Product Media",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Product photography, relighting and cutouts"
+            },
+            {
+              "id": "openmotion-flat-lay-product",
+              "label": "Flat-Lay Product",
+              "source": "library",
+              "role": "Commercial product framing and composition"
+            }
+          ],
+          "scenes": [
+            "text-to-image",
+            "image-edit",
+            "remove-background",
+            "relight"
+          ],
+          "promptTemplate": "Commercial product photo of {productName}: {productDescription}, bold Black Friday campaign lighting"
+        },
+        {
+          "id": "detail-page",
+          "type": "web-page",
+          "title": "Detail page",
+          "hint": "Build your sale detail page and embed your product images directly into the layout.",
+          "icon": "layout-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "page"
+          ],
+          "dependsOn": [
+            "product-images"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-design",
+              "label": "Sale Detail Page",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/design/start",
+              "role": "Responsive sale page with embedded product photos"
+            }
+          ],
+          "page": {
+            "recipe": "sale",
+            "designScenario": "prototype",
+            "templates": [
+              "saas-landing",
+              "pricing-page",
+              "poster-hero"
+            ],
+            "mode": "both"
+          }
+        },
+        {
+          "id": "sales-film",
+          "type": "video",
+          "title": "30s sales film",
+          "hint": "Create a 30-second product promo video or pick a Black Friday style.",
+          "icon": "clapperboard-line",
+          "accepts": [
+            "image",
+            "audio"
+          ],
+          "produces": [
+            "video",
+            "motion"
+          ],
+          "dependsOn": [
+            "product-images"
+          ],
+          "executionMode": "hybrid",
+          "skills": [
+            {
+              "id": "openmotion-sale-countdown",
+              "label": "Sale Countdown",
+              "source": "library",
+              "role": "Urgency countdown intro and offer beats"
+            },
+            {
+              "id": "openmotion-sale-promo",
+              "label": "Sale Promo",
+              "source": "library",
+              "role": "High-impact discount showcase motion"
+            },
+            {
+              "id": "openmotion-sale-carousel",
+              "label": "Sale Carousel",
+              "source": "library",
+              "role": "Multi-angle product card reveal"
+            }
+          ],
+          "scenes": [
+            "image-to-video",
+            "video-multi-shot"
+          ],
+          "promptTemplate": "30s Black Friday sales film for {productName}: {salePrice}, code {promoCode}, {saleWindow}",
+          "motion": {
+            "templateSource": "black-friday",
+            "skills": [
+              "openmotion-sale-countdown",
+              "openmotion-sale-promo",
+              "openmotion-sale-carousel"
+            ],
+            "defaultDurationSeconds": 30
+          }
+        },
+        {
+          "id": "social",
+          "type": "social-pack",
+          "title": "Social posts",
+          "hint": "Draft sale announcements with pricing, promo codes and countdown dates for every channel.",
+          "icon": "chat-1-line",
+          "accepts": [
+            "image",
+            "video",
+            "page"
+          ],
+          "produces": [
+            "text"
+          ],
+          "dependsOn": [
+            "detail-page",
+            "sales-film"
+          ],
+          "executionMode": "agent",
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Promo Posts",
+              "source": "library",
+              "role": "Pricing, promo code and countdown posts"
+            }
+          ],
+          "platforms": [
+            "x",
+            "instagram",
+            "tiktok",
+            "douyin",
+            "xiaohongshu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-influencer",
+      "category": "role",
+      "title": "Virtual Creator Episode",
+      "subtitle": "Script, consistent persona visuals, bio page, voiceover, and talking video",
+      "description": "Produce a complete creator episode: write the script, keep your persona consistent, build a link-in-bio page, generate voiceover and a talking video, and draft social posts.",
+      "badge": "New",
+      "icon": "user-3-line",
+      "links": [
+        "design-studio",
+        "motion-studio",
+        "skills"
+      ],
+      "briefFields": [
+        {
+          "id": "idea",
+          "label": "Core idea",
+          "kind": "textarea",
+          "required": true,
+          "placeholder": "Describe what you want to create and the outcome you want.",
+          "maxLength": 2000
+        },
+        {
+          "id": "audience",
+          "label": "Audience",
+          "kind": "text",
+          "placeholder": "Who is this for?",
+          "maxLength": 200
+        },
+        {
+          "id": "tone",
+          "label": "Copy tone",
+          "kind": "select",
+          "options": [
+            {
+              "id": "bold",
+              "label": "Bold & direct"
+            },
+            {
+              "id": "friendly",
+              "label": "Friendly"
+            },
+            {
+              "id": "premium",
+              "label": "Premium"
+            },
+            {
+              "id": "playful",
+              "label": "Playful"
+            },
+            {
+              "id": "informative",
+              "label": "Informative"
+            }
+          ]
+        },
+        {
+          "id": "language",
+          "label": "Copy language",
+          "kind": "select",
+          "options": [
+            {
+              "id": "en",
+              "label": "English"
+            },
+            {
+              "id": "zh-CN",
+              "label": "Simplified Chinese"
+            }
+          ]
+        },
+        {
+          "id": "brandName",
+          "label": "Brand name",
+          "kind": "text",
+          "placeholder": "Optional brand or studio name",
+          "maxLength": 120
+        },
+        {
+          "id": "personaName",
+          "label": "Persona name",
+          "kind": "text",
+          "required": true,
+          "placeholder": "Mina Park",
+          "maxLength": 120
+        },
+        {
+          "id": "niche",
+          "label": "Creator niche",
+          "kind": "text",
+          "placeholder": "Tech explainers & daily workflow tips",
+          "maxLength": 200
+        },
+        {
+          "id": "platformFocus",
+          "label": "Target platforms",
+          "kind": "multi",
+          "options": [
+            {
+              "id": "x",
+              "label": "X"
+            },
+            {
+              "id": "instagram",
+              "label": "Instagram"
+            },
+            {
+              "id": "tiktok",
+              "label": "TikTok"
+            },
+            {
+              "id": "douyin",
+              "label": "Douyin"
+            },
+            {
+              "id": "xiaohongshu",
+              "label": "Xiaohongshu"
+            },
+            {
+              "id": "linkedin",
+              "label": "LinkedIn"
+            }
+          ]
+        },
+        {
+          "id": "topic",
+          "label": "Episode topic",
+          "kind": "text",
+          "placeholder": "3 automation habits that save 5 hours a week",
+          "maxLength": 240
+        },
+        {
+          "id": "scriptOutline",
+          "label": "Script notes",
+          "kind": "textarea",
+          "placeholder": "Hook, 3 talking points and closing question",
+          "maxLength": 3000
+        },
+        {
+          "id": "voiceStyle",
+          "label": "Voice style",
+          "kind": "text",
+          "placeholder": "Warm, energetic conversational delivery",
+          "maxLength": 160
+        }
+      ],
+      "steps": [
+        {
+          "id": "brief",
+          "type": "brief",
+          "title": "Brief & script",
+          "hint": "Define your persona, episode topic and beat-by-beat spoken script.",
+          "icon": "file-text-line",
+          "accepts": [],
+          "produces": [
+            "text"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Episode Script",
+              "source": "library",
+              "role": "Hook, talking points and closing CTA script"
+            }
+          ]
+        },
+        {
+          "id": "persona",
+          "type": "image",
+          "title": "Persona visuals",
+          "hint": "Generate consistent character frames from reference photos, or upload your own.",
+          "icon": "user-3-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "image"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Character Visuals",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Consistent persona portraits from references"
+            }
+          ],
+          "scenes": [
+            "image-edit",
+            "text-to-image"
+          ],
+          "promptTemplate": "Consistent portrait of {personaName}, {niche} creator talking about {topic}, natural studio lighting"
+        },
+        {
+          "id": "home-page",
+          "type": "web-page",
+          "title": "Link-in-bio page",
+          "hint": "Build a creator profile page and embed your persona avatar and gallery visuals.",
+          "icon": "global-line",
+          "accepts": [
+            "image"
+          ],
+          "produces": [
+            "page"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-design",
+              "label": "Link-in-Bio Page",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/design/start",
+              "role": "Creator profile page with persona gallery"
+            }
+          ],
+          "page": {
+            "recipe": "link-in-bio",
+            "designScenario": "prototype",
+            "templates": [
+              "kami-landing",
+              "waitlist-page"
+            ],
+            "mode": "both"
+          }
+        },
+        {
+          "id": "voice",
+          "type": "audio",
+          "title": "Voiceover & audio",
+          "hint": "Generate speech from your script or background music, or upload recorded audio.",
+          "icon": "voiceprint-line",
+          "accepts": [
+            "text"
+          ],
+          "produces": [
+            "audio"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-media",
+              "label": "Voiceover & Music",
+              "source": "workflow",
+              "resourceUri": "openmotion://workflow/media/start",
+              "role": "Spoken narration and background track"
+            }
+          ],
+          "audioModes": [
+            "speech",
+            "music"
+          ],
+          "promptTemplate": "{voiceStyle} voiceover for {personaName} covering {topic}"
+        },
+        {
+          "id": "talking-video",
+          "type": "video",
+          "title": "Talking video",
+          "hint": "Animate your persona frame with synced audio or create a talking-head Motion project.",
+          "icon": "movie-line",
+          "accepts": [
+            "image",
+            "audio"
+          ],
+          "produces": [
+            "video",
+            "motion"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-talking-head-recreation",
+              "label": "Talking Head Film",
+              "source": "library",
+              "role": "Presenter video pacing and motion graphics"
+            },
+            {
+              "id": "openmotion-presenter-story",
+              "label": "Presenter Story",
+              "source": "library",
+              "role": "Creator narrative framing and overlays"
+            },
+            {
+              "id": "openmotion-caption-styling",
+              "label": "Caption Styling",
+              "source": "library",
+              "role": "Dynamic synced creator subtitles"
+            }
+          ],
+          "scenes": [
+            "image-to-video",
+            "text-to-video"
+          ],
+          "promptTemplate": "Talking-head creator clip of {personaName} explaining {topic}, natural gestures and framing",
+          "motion": {
+            "templateSource": "motion",
+            "skills": [
+              "openmotion-talking-head-recreation"
+            ],
+            "defaultDurationSeconds": 30
+          }
+        },
+        {
+          "id": "social",
+          "type": "social-pack",
+          "title": "Social posts",
+          "hint": "Adapt the episode hook and link-in-bio CTA for every social channel.",
+          "icon": "chat-1-line",
+          "accepts": [
+            "image",
+            "video",
+            "page"
+          ],
+          "produces": [
+            "text"
+          ],
+          "skills": [
+            {
+              "id": "openmotion-ad-script",
+              "label": "Social Distribution",
+              "source": "library",
+              "role": "Multi-platform episode hooks and links"
+            }
+          ],
+          "platforms": [
+            "x",
+            "instagram",
+            "tiktok",
+            "douyin",
+            "xiaohongshu",
+            "linkedin"
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPlatforms": [
+    {
+      "id": "x",
+      "label": "X",
+      "maxChars": 280,
+      "maxHashtags": 2,
+      "aspect": "16:9"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "maxChars": 2200,
+      "maxHashtags": 8,
+      "aspect": "4:5"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "maxChars": 2200,
+      "maxHashtags": 5,
+      "aspect": "9:16"
+    },
+    {
+      "id": "douyin",
+      "label": "Douyin",
+      "maxChars": 1000,
+      "maxHashtags": 5,
+      "aspect": "9:16"
+    },
+    {
+      "id": "xiaohongshu",
+      "label": "Xiaohongshu",
+      "maxChars": 1000,
+      "maxTitleChars": 20,
+      "maxHashtags": 10,
+      "aspect": "3:4"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "maxChars": 3000,
+      "maxHashtags": 3,
+      "aspect": "1:1"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "douyin",
+      "label": "Douyin",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "xiaohongshu",
+      "label": "Xiaohongshu",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "wechat",
+      "label": "WeChat Channels",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "bilibili",
+      "label": "Bilibili",
+      "aspect": "16:9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "reels",
+      "label": "Instagram Reels",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "shorts",
+      "label": "YouTube Shorts",
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "canvases": [
+    {
+      "id": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "label": "Vertical"
+    },
+    {
+      "id": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "label": "Landscape"
+    },
+    {
+      "id": "1:1",
+      "width": 1080,
+      "height": 1080,
+      "label": "Square"
+    },
+    {
+      "id": "4:5",
+      "width": 1080,
+      "height": 1350,
+      "label": "Portrait"
+    }
+  ]
+}

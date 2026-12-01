@@ -1,0 +1,31 @@
+{
+  "name": "bb-plugin-cha-workshop",
+  "version": "0.2.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "CHA 3D Engineering",
+    "description": "Детали, концепты и конструкторские задачи в общей мастерской 3Dcad.",
+    "branding": {
+      "icon": "./assets/workshop.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": [
+      "engine/skills"
+    ]
+  },
+  "dependencies": {
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "private": true
+}

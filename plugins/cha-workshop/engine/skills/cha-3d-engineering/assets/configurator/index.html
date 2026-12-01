@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>CHA · Втулка</title>
+<style>
+*{box-sizing:border-box}body{max-width:900px;margin:5vh auto;padding:20px;background:#152126;color:#eff3eb;font:16px system-ui}h1{font-weight:500}canvas{width:100%;background:#1c3339;border-radius:8px}form{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}label{display:grid;gap:5px}input,button{padding:9px;font:inherit;border-radius:4px;border:0}button{cursor:pointer;background:#a3e1d6;color:#123435}button:disabled{opacity:.5}output{display:block;margin:14px 0}
+</style>
+<h1>Параметрическая втулка</h1>
+<canvas width="860" height="380" aria-label="Аксонометрия построенного тела"></canvas>
+<form id="params"><label>Наружный Ø, мм<input name="outer" type="number" min="0.1" step="any" required></label><label>Внутренний Ø, мм<input name="bore" type="number" min="0.1" step="any" required></label><label>Длина, мм<input name="length" type="number" min="0.1" step="any" required></label></form>
+<output id="status" role="status">Загрузка CAD…</output>
+<button id="save" disabled>Скачать STEP</button> <button id="saveParams" disabled>Скачать параметры для SVG/DXF</button>
+<script src="node_modules/replicad/dist/replicad.umd.cjs"></script>
+<script type="module">
+import init from "./node_modules/replicad-opencascadejs/dist/replicad_single.js";
+import {makePart} from "./model.mjs";
+const cad=window.replicad, ctx=document.querySelector("canvas").getContext("2d");
+const params=document.querySelector("form"), status=document.querySelector("output"), save=document.querySelector("button");
+const saveParams=document.querySelector("#saveParams");
+const defaults=await fetch("./parameters.json").then(r=>r.json());
+for(const [key,value] of Object.entries(defaults))params.elements.namedItem(key).value=value;
+let part,current;
+function render(shape){
+  const {vertices,triangles}=shape.mesh({tolerance:0.08,angularTolerance:0.12}), pts=[];
+  for(let i=0;i<vertices.length;i+=3){
+    const [x,y,z]=vertices.slice(i,i+3);
+    pts.push([.866*(x-y),.4*(x+y)-.825*z,.52*(x+y)+.67*z]);
+  }
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+  const scale=Math.min(760/(x1-x0),300/(y1-y0)),faces=[];
+  for(let i=0;i<triangles.length;i+=3){
+    const [a,b,c]=triangles.slice(i,i+3).map(j=>pts[j]);
+    faces.push({a,b,c,depth:(a[2]+b[2]+c[2])/3});
+  }
+  const point=p=>[430+(p[0]-(x0+x1)/2)*scale,190+(p[1]-(y0+y1)/2)*scale];
+  ctx.clearRect(0,0,860,380);
+  for(const {a,b,c} of faces.sort((p,q)=>p.depth-q.depth)){
+    const ab=b.map((v,i)=>v-a[i]),ac=c.map((v,i)=>v-a[i]);
+    const n=[ab[1]*ac[2]-ab[2]*ac[1],ab[2]*ac[0]-ab[0]*ac[2],ab[0]*ac[1]-ab[1]*ac[0]];
+    const light=(-.25*n[0]-.7*n[1]-.6*n[2])/(Math.hypot(...n)||1);
+    ctx.fillStyle=ctx.strokeStyle="hsl(169 37% "+(50+25*light)+"%)";
+    ctx.lineWidth=.55;ctx.beginPath();ctx.moveTo(...point(a));ctx.lineTo(...point(b));ctx.lineTo(...point(c));ctx.closePath();ctx.fill();ctx.stroke();
+  }
+}
+function rebuild(){
+  part?.delete();part=null;save.disabled=saveParams.disabled=true;ctx.clearRect(0,0,860,380);
+  try{
+    const p=Object.fromEntries([...new FormData(params)].map(([k,v])=>[k,Number(v)]));
+    current=p;part=makePart(cad,p);render(part);status.textContent="Объём "+cad.measureVolume(part).toFixed(2)+" мм³";save.disabled=saveParams.disabled=false;
+  }catch(e){status.textContent=e.message;}
+}
+function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+save.onclick=()=>download(part.blobSTEP(),"sleeve.step");
+saveParams.onclick=()=>download(new Blob([JSON.stringify(current,null,2)],{type:"application/json"}),"parameters.json");
+try{cad.setOC(await init());params.addEventListener("input",rebuild);rebuild()}catch(e){status.textContent="CAD недоступен. "+e.message}
+</script></html>

@@ -1,0 +1,511 @@
+.pub {
+  --pub-page: var(--canvas, #121826);
+  --pub-text: var(--ink, #e4e4e7);
+  --pub-muted: var(--muted-foreground, #a7a9af);
+  --pub-panel: color-mix(in srgb, var(--pub-text) 3%, var(--pub-page));
+  --line: var(--border, #2e3441);
+  --soft: color-mix(in srgb, var(--pub-text) 7%, var(--pub-page));
+  --pub-accent: var(--primary, #65baff);
+  --pub-selected: color-mix(in srgb, var(--pub-accent) 10%, var(--pub-page));
+  --pub-selected-border: color-mix(in srgb, var(--pub-accent) 42%, var(--pub-page));
+  --pub-selected-text: color-mix(in srgb, var(--pub-accent) 65%, var(--pub-text));
+  box-sizing: border-box;
+  width: 100%;
+  margin: auto;
+  padding: clamp(12px, 2.2vw, 32px);
+  height: 100%;
+  overflow: auto;
+  font: 14px/1.45 var(--font-sans, system-ui, sans-serif);
+  color: var(--pub-text);
+  background: var(--pub-page);
+  accent-color: var(--pub-accent);
+  container-type: inline-size;
+}
+.pub > * {
+  max-width: 1220px;
+  margin-inline: auto;
+}
+.pub * {
+  box-sizing: border-box;
+}
+.pub header,
+.pub-tools,
+.pub-cardhead,
+.pub nav,
+.pub-cal footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.pub h1,
+.pub h2,
+.pub h3,
+.pub p,
+.pub figure {
+  margin: 0;
+}
+.pub h1 {
+  font-size: clamp(22px, 3cqi, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  font-weight: 650;
+}
+.pub h2 {
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.pub h3 {
+  font-size: 15px;
+  font-weight: 650;
+}
+.pub small,
+.pub figcaption {
+  font-size: 12px;
+  color: var(--pub-muted);
+}
+.pub-top {
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px 12px 0 0;
+  background: var(--pub-panel);
+}
+.pub nav {
+  justify-content: flex-start;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  margin: 0 auto 16px;
+  padding: 6px 8px;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.pub button,
+.pub input,
+.pub select,
+.pub textarea {
+  font: inherit;
+  color: inherit;
+}
+.pub button,
+.pub a {
+  cursor: pointer;
+}
+.pub button {
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--pub-panel);
+}
+.pub button:enabled:hover {
+  background: var(--soft);
+}
+.pub button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.pub .primary {
+  background: var(--pub-text);
+  border-color: transparent;
+  color: var(--pub-page);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.pub button.primary:enabled:hover {
+  background: color-mix(in srgb, var(--pub-text) 88%, var(--pub-page));
+}
+.pub nav button {
+  border: 1px solid transparent;
+  color: var(--pub-muted);
+  background: transparent;
+  padding: 5px 10px;
+}
+.pub nav button.selected,
+.pub nav button.selected:hover,
+.pub-grid button.sel,
+.pub-grid button.sel:hover {
+  background: var(--pub-selected);
+  border-color: var(--pub-selected-border);
+  color: var(--pub-selected-text);
+  font-weight: 650;
+}
+.pub :is(button, a, summary, select, input, textarea):focus-visible {
+  outline: 2px solid var(--ring, var(--pub-accent));
+  outline-offset: 2px;
+}
+.pub-layout {
+  display: grid;
+  grid-template-columns: minmax(206px, 265px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+.pub-cal {
+  background: var(--pub-panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+.pub-cal header button,
+.pub-grid button {
+  border: 1px solid transparent;
+  background: transparent;
+}
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: center;
+  text-align: center;
+  margin: 12px 0;
+}
+.pub-grid small {
+  padding: 6px 0;
+}
+.pub-grid button {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.pub-grid i {
+  position: absolute;
+  bottom: 1px;
+  left: calc(50% - 2px);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--pub-accent);
+}
+.pub-cal footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--pub-muted);
+}
+.pub-agenda section,
+.pub-kit {
+  margin-bottom: 28px;
+}
+.pub-agenda h3 {
+  margin: 0 0 12px;
+  text-transform: capitalize;
+}
+.pub-card {
+  border: 1px solid var(--line);
+  border-left: 3px solid;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--pub-panel);
+}
+.pub .pub-rowbtn {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 16px;
+  border: 0;
+  padding: 3px 0;
+  min-width: 0;
+  background: transparent;
+  overflow-wrap: anywhere;
+}
+.pub-rowbtn span {
+  display: grid;
+}
+.pub time {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex: none;
+}
+.pub-status {
+  font-size: 12px;
+  text-align: right;
+  color: var(--pub-muted);
+}
+.pub-status.published,
+.pub-status.rehearsed {
+  color: var(--success, #22c55e);
+}
+.pub-status.blocked,
+.pub-status.failed,
+.pub-error {
+  color: var(--destructive-text, #ff8181);
+}
+.pub-error {
+  padding: 9px 0;
+  overflow-wrap: anywhere;
+}
+.pub a {
+  color: var(--pub-selected-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pub-detail {
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+  padding-top: 12px;
+}
+.pub-detail p {
+  white-space: pre-wrap;
+  margin: 8px 0;
+}
+.pub-tools {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.pub-kit > header {
+  margin-bottom: 10px;
+}
+.pub-kit h2 {
+  margin-top: 3px;
+}
+.pub figure {
+  max-width: 460px;
+  min-width: 0;
+}
+.pub figure video,
+.pub figure img {
+  display: block;
+  max-height: 290px;
+  max-width: 100%;
+  border-radius: 4px;
+  background: #171819;
+}
+.pub-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 10px 0;
+}
+.pub figcaption {
+  padding-top: 4px;
+  overflow-wrap: anywhere;
+}
+.pub-channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 16px;
+}
+.pub-channels article,
+.pub-formrow {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--pub-panel);
+}
+.pub-channels p {
+  margin: 12px 0;
+}
+.pub input,
+.pub textarea,
+.pub select {
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--pub-page);
+  color: var(--pub-text);
+  max-width: 100%;
+  min-width: 0;
+}
+.pub label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+.pub fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.pub-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+.pub-fields label {
+  flex: 1 1 180px;
+}
+.pub-editor > header {
+  margin-bottom: 18px;
+}
+.pub-editor h3 {
+  margin: 20px 0 8px;
+}
+.pub-formrow {
+  margin-bottom: 12px;
+}
+.pub-formrow textarea {
+  resize: vertical;
+}
+.pub-tools input[type="number"] {
+  width: 84px;
+}
+.pub-tools select {
+  max-width: min(100%, 450px);
+}
+.pub b,
+.pub strong {
+  font-weight: 620;
+}
+@container (max-width: 650px) {
+  .pub-layout {
+    grid-template-columns: 1fr;
+  }
+  .pub-cal {
+    max-width: 320px;
+  }
+  .pub-cardhead,
+  .pub-kit > header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .pub .pub-rowbtn {
+    gap: 8px;
+  }
+  .pub-cardhead {
+    display: grid;
+    justify-content: stretch;
+    gap: 4px;
+  }
+  .pub-cardhead .pub-status {
+    text-align: left;
+  }
+  .pub-tools {
+    gap: 8px;
+  }
+}
+.pub-review {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+.pub-review h3 {
+  margin-bottom: 6px;
+}
+.pub-description {
+  white-space: pre-wrap;
+}
+.pub-phone {
+  margin: 12px 0;
+}
+.pub-phone summary {
+  cursor: pointer;
+}
+.pub-phone small {
+  display: block;
+  margin-top: 8px;
+}
+.pub-connections-heading {
+  margin-bottom: 18px;
+}
+.pub-connection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.pub-connection {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--pub-panel);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+.pub-connection header {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pub-connection h3 {
+  font-size: 17px;
+  letter-spacing: -0.03em;
+}
+.pub-connection a {
+  color: var(--pub-selected-text);
+  text-underline-offset: 3px;
+}
+.pub-connection-state {
+  font-size: 12px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 4px 10px;
+}
+.pub-connection-state.ready {
+  color: light-dark(#236940, #90d5aa);
+  background: color-mix(in srgb, #419b64 11%, transparent);
+}
+.pub-connection-state.limited,
+.pub-connection-state.error,
+.pub-connection-state.mismatch,
+.pub-connection-state.reconnect {
+  color: light-dark(#8b4828, #efa88c);
+}
+.pub-channel-id,
+.pub-connect-form code {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.pub-connection dl {
+  margin: 0;
+  display: grid;
+  gap: 5px;
+}
+.pub-connection dl div {
+  display: grid;
+  grid-template-columns: minmax(86px, 0.7fr) 1.5fr;
+  gap: 10px;
+}
+.pub-connection dt,
+.pub-last-login {
+  color: var(--pub-muted);
+}
+.pub-connection dd {
+  margin: 0;
+}
+.pub-connection ul {
+  margin: 0;
+  padding-left: 17px;
+  font-size: 13px;
+}
+.pub-connection footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pub-connect-form {
+  display: grid;
+  gap: 10px;
+  border: 1px solid var(--line);
+  background: var(--pub-page);
+  padding: 12px;
+  border-radius: 6px;
+}
+.pub-connect-form label {
+  display: grid;
+  gap: 4px;
+}
+.pub-connect-form label.pub-inline-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+@container (max-width: 720px) {
+  .pub-connection-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.pub-web-route {border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+.pub-web-route h4 {margin:6px 0 0}
+.pub-web-route button {justify-self:start}

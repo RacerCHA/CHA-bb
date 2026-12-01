@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.session
+*.private.json
+.DS_Store
+__pycache__/

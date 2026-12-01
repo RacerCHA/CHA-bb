@@ -1,0 +1,7 @@
+import fs from 'node:fs/promises';import path from 'node:path';import {spawn} from 'node:child_process';import {runBlender} from './blender.mjs';
+export async function runCad(args){const root=process.env.CAD_PLUGIN_ROOT||path.resolve(import.meta.dirname,'../..');await fs.mkdir(args.outputDir,{recursive:true});const config=path.join(args.outputDir,'cad-operation.json');await fs.writeFile(config,JSON.stringify(args));
+ const executable=process.env.FREECAD_PYTHON||'/Applications/FreeCAD.app/Contents/Resources/bin/python';const lib=process.env.FREECAD_LIBRARY_PATH||'/Applications/FreeCAD.app/Contents/Resources/lib';
+ await new Promise((resolve,reject)=>{const c=spawn(executable,[path.join(root,'scripts/cad_bridge.py'),config],{env:{...process.env,PYTHONPATH:lib+(process.env.PYTHONPATH?path.delimiter+process.env.PYTHONPATH:'')},stdio:['ignore','pipe','pipe']});let log='';c.stdout.on('data',b=>{log=(log+b).slice(-10000);});c.stderr.on('data',b=>{log=(log+b).slice(-10000);});const timer=setTimeout(()=>c.kill('SIGKILL'),240000);c.on('error',e=>{clearTimeout(timer);reject(e);});c.on('close',async code=>{clearTimeout(timer);await fs.writeFile(path.join(args.outputDir,'freecad.log'),log);code===0?resolve():reject(Error('CAD: '+log.slice(-2000)));});});
+ const cad=JSON.parse(await fs.readFile(path.join(args.outputDir,'cad-checks.json'),'utf8'));
+ const preview=await runBlender({inputPath:path.join(args.outputDir,'cad-preview.obj'),outputDir:args.outputDir,units:'mm'});return {...preview,...cad};
+}

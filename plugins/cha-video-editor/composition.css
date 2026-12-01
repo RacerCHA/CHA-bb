@@ -1,0 +1,46 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-comp-shape {
+  position: relative;
+  margin: 6px 0;
+  background: var(--ws-panel);
+  overflow: hidden;
+  border: 1px solid var(--ws-line);
+}
+.cha-comp-shape img,
+.cha-comp-shape video,
+.cha-comp-shape svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cha-comp-shape svg {
+  touch-action: none;
+}
+.cha-comp-shape ellipse {
+  cursor: move;
+}
+.cha-comp-shape text {
+  font: 36px sans-serif;
+  fill: white;
+  paint-order: stroke;
+  stroke: #263740;
+  stroke-width: 3;
+  pointer-events: none;
+}
+.cha-comp-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #131820;
+}
+.cha-comp input[type="checkbox"] {
+  width: auto;
+}
+.cha-comp small {
+  display: block;
+  font-size: 11px;
+  color: var(--ws-secondary);
+}
+}

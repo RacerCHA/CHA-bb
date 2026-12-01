@@ -1,0 +1,20 @@
+{
+  "file": "sleeve-bore10.step",
+  "solids": 1,
+  "valid": true,
+  "bounds_mm": [
+    [
+      -10.0,
+      -10.0,
+      0.0
+    ],
+    [
+      10.0,
+      10.0,
+      10.0
+    ]
+  ],
+  "volumes_mm3": [
+    2356.1945
+  ]
+}

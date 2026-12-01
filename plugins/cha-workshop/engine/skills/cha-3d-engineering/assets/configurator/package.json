@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "makerjs": "0.19.2",
+    "replicad": "1.2.1",
+    "replicad-opencascadejs": "1.2.1"
+  },
+  "name": "cha-sleeve-configurator",
+  "private": true
+}

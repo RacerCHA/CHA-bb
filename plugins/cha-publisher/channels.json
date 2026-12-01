@@ -1,0 +1,44 @@
+{
+  "telegram": {
+    "name": "Telegram",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#2584b3"
+  },
+  "twitch": {
+    "name": "Twitch",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#8351c4"
+  },
+  "tiktok": {
+    "name": "TikTok",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#187878"
+  },
+  "instagram": {
+    "name": "Instagram",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#bd4275"
+  },
+  "boosty": {
+    "name": "Boosty",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#bc541c"
+  },
+  "youtube": {
+    "name": "YouTube",
+    "handle": "",
+    "url": "",
+    "studio": "",
+    "color": "#be383a"
+  }
+}

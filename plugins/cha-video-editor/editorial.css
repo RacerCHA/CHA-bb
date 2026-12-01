@@ -1,0 +1,204 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.ve-multicam,
+.sp-body,
+.sp-phrase {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.ve-multicam {
+  padding: 8px;
+}
+.ve-multicam label,
+.sp-body label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+}
+.ve-multicam input,
+.ve-multicam select,
+.sp-body input,
+.sp-body select,
+.sp-phrase textarea {
+  min-width: 0;
+  max-width: 100%;
+  background: var(--ws-field);
+  color: inherit;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  padding: 4px;
+}
+.ve-multicam select,
+.sp-body select,
+.sp-phrase textarea {
+  width: 100%;
+}
+.ve-multicam button,
+.sp-body button {
+  font: inherit;
+  font-size: 11px;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-panel);
+  color: var(--ws-text);
+  padding: 4px 6px;
+  cursor: pointer;
+}
+.ve-multicam button:disabled,
+.sp-body button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.ve-multicam small,
+.sp-body small {
+  color: var(--ce-muted, #afb1bb);
+  font-size: 10px;
+}
+.ve-multicam details > *,
+.ve-speech .sp-body {
+  margin-top: 6px;
+}
+.mc-camera-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+.ve-multicam .mc-angle {
+  padding: 0;
+  display: grid;
+  background: var(--ws-panel);
+  text-align: left;
+  overflow: hidden;
+}
+.mc-angle video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: black;
+}
+.mc-angle span {
+  padding: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 10px;
+}
+.ve-multicam .mc-active,
+.sp-body button[aria-pressed="true"] {
+  border-color: var(--ce-accent, #78e5cf);
+  color: var(--ce-accent, #78e5cf);
+}
+.sp-words {
+  display: flex;
+  align-content: flex-start;
+  flex-wrap: wrap;
+  gap: 2px;
+  max-height: 220px;
+  overflow: auto;
+}
+.sp-body .sp-words button {
+  padding: 1px 3px;
+  background: transparent;
+  border-color: transparent;
+}
+.sp-body .sp-words button[aria-pressed="true"] {
+  background: var(--ws-selection);
+  color: var(--ws-selected);
+}
+.sp-actions,
+.sp-fields,
+.sp-pagination,
+.sp-phrase > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.sp-pagination {
+  justify-content: space-between;
+}
+.sp-fields label,
+.sp-fields input {
+  flex: 1;
+  min-width: 0;
+}
+.sp-phrase {
+  padding: 6px 0;
+  border-top: 1px solid var(--ws-line);
+}
+.sp-phrase b {
+  margin-right: auto;
+}
+.sp-phrase textarea {
+  resize: vertical;
+  font: inherit;
+  font-size: 12px;
+  min-height: 42px;
+}
+.sp-search,
+.sp-hits {
+  display: flex;
+  gap: 4px;
+}
+.sp-search input {
+  flex: 1;
+}
+.sp-hits {
+  flex-direction: column;
+}
+.sp-hits > button {
+  text-align: left;
+}
+.mc-expanded {
+  position: fixed;
+  inset: 4vh 4vw;
+  z-index: 30;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  box-shadow: 0 0 0 100vmax var(--ws-backdrop);
+}
+.mc-stage-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.mc-stage-controls > b {
+  margin-right: auto;
+}
+.mc-expanded .mc-camera-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(32%, 300px), 1fr));
+  align-content: center;
+  flex: 1;
+}
+.mc-expanded .mc-angle span {
+  font-size: 13px;
+}
+.ve-speech.sp-expanded {
+  position: fixed;
+  inset: 5vh max(5vw, calc((100vw - 780px) / 2));
+  z-index: 30;
+  padding: 14px 18px;
+  overflow: auto;
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  box-shadow: 0 0 0 100vmax var(--ws-backdrop);
+}
+.sp-expanded .sp-words {
+  max-height: 42vh;
+}
+.sp-expanded .sp-body .sp-words button {
+  font-size: 14px;
+  padding: 4px 5px;
+}
+}

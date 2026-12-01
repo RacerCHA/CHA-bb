@@ -1,0 +1,63 @@
+{
+  "project_id": "sleeve-inspection",
+  "revision": "R1",
+  "parent": null,
+  "units": "mm",
+  "coordinates": "Origin at bore axis on base face, Z along bore, right handed",
+  "locked_dimensions": {
+    "outer_diameter_mm": 20,
+    "bore_mm": 10,
+    "length_mm": 10
+  },
+  "tools": {
+    "exchange": "replicad 1.2.1",
+    "inspection": "CadQuery 2.6.1"
+  },
+  "manufacturing": {
+    "purpose": "exchange example",
+    "material": null,
+    "nozzle_mm": null,
+    "layer_mm": null
+  },
+  "parts": {
+    "sleeve": {
+      "name": "Втулка",
+      "owner": "external",
+      "source": "sleeve.step",
+      "step": "sleeve.step",
+      "mesh": "sleeve.stl",
+      "parameters": {
+        "outer_diameter_mm": 20,
+        "bore_mm": 10,
+        "length_mm": 10
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "exchange-volume",
+      "part_id": "sleeve",
+      "depends_on": [
+        "sleeve"
+      ],
+      "inputs": [
+        "inspection.json",
+        "sleeve.step"
+      ],
+      "expected": "Одно замкнутое тело, объём 750π мм³",
+      "measured": {
+        "solids": 1,
+        "volume_mm3": 2356.1945
+      },
+      "method": "Повторное чтение STEP в OCCT, подсчёт тел и интеграл объёма",
+      "status": "pass",
+      "signature": "4c8155d4951c59006276f9c1bf2361613502a92c26553d73f1f9e5a66bcf9006",
+      "measured_revision": "R1",
+      "freshness": "current"
+    }
+  ],
+  "references": [],
+  "cameras": {},
+  "artifacts": [],
+  "change_summary": "Импорт втулки для проверки обмена"
+}

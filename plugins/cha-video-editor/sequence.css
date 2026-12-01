@@ -1,0 +1,8 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-seq-tabs,.seq-buttons,.seq-point{display:flex;align-items:center;gap:4px;min-width:0}
+.cha-seq-tabs{max-width:36%;overflow-x:auto;scrollbar-width:thin}
+.cha-seq-tabs button{border:1px solid var(--ws-line);background:var(--ws-panel);color:var(--ws-text);border-radius:6px;padding:3px 7px;white-space:nowrap}
+.cha-seq-tabs button[aria-pressed=true]{border-color:var(--ws-selection-edge);color:var(--ws-selected)}
+.seq-buttons{flex-wrap:wrap;margin:7px 0}.cha-seq-panel h4{margin:8px 0}.cha-seq-panel details{margin:9px 0}.cha-seq-panel input:not([type=checkbox]){max-width:100%}.seq-clips{max-height:170px;overflow:auto}.seq-clips label{display:flex;align-items:center}.seq-point .cha-scrub{flex:1}.seq-point .cha-scrub-value{width:42px}
+fieldset.cha-seq-panel {border:0; min-inline-size:0; margin:0;}
+}

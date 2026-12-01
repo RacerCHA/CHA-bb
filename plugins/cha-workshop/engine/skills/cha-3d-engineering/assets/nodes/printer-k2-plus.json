@@ -1,0 +1,15 @@
+{
+  "id": "creality-k2-plus-user",
+  "units": "mm",
+  "printer": "Creality K2 Plus",
+  "slicer": "Creality Print",
+  "bed_xyz": [350,350,350],
+  "part_limit_xyz": [300,300,300],
+  "usual_material": "PLA",
+  "selected_material": null,
+  "nozzle_diameter": null,
+  "layer_height": null,
+  "verified_process_offsets": [],
+  "empirical_fits_ref": "library.json#heat-inserts",
+  "note": "Типовые посадки M3/M4 подтверждены пользователем; отдельная калибровка смещения для цветной вставки, сопло и слой конкретной печати не заданы."
+}

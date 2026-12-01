@@ -1,0 +1,55 @@
+/* Codex Slate · BB desktop palette */
+:root,
+.light {
+  --font-sans: "Satoshi", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-terminal: var(--font-mono);
+  --canvas: #ffffff;
+  --ink: #1a1c1f;
+  --sidebar: #f6f6f6;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary: #126cb1;
+  --primary-foreground: #ffffff;
+  --file-accent: var(--primary);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-ring: var(--primary);
+  --ring: var(--primary);
+  --muted-foreground: color-mix(in srgb, var(--ink) 71%, var(--canvas));
+  --subtle-foreground: color-mix(in srgb, var(--ink) 60%, var(--canvas));
+  --readback-foreground: color-mix(in srgb, var(--ink) 65%, var(--canvas));
+  --sidebar-foreground: var(--ink);
+  --sidebar-accent-foreground: var(--ink);
+  --border: color-mix(in srgb, var(--ink) 13%, var(--canvas));
+  --border-hairline: color-mix(in srgb, var(--ink) 9%, var(--canvas));
+  --border-seam: var(--border-hairline);
+  --sidebar-border: var(--border-seam);
+  --surface-scrim: var(--canvas);
+  --success: #157347;
+  --diff-added: #147d40;
+  --diff-removed: #ba2623;
+  --destructive: #ba2623;
+  --destructive-foreground: #ffffff;
+  --destructive-text: #a62020;
+}
+.dark {
+  --canvas: #111827;
+  --ink: #e4e4e7;
+  --sidebar: #0e1421;
+  --card: #202635;
+  --popover: #2c3240;
+  --primary: #65baff;
+  --primary-foreground: #111827;
+  --sidebar-accent: #1e2634;
+  --secondary: #202635;
+  --accent: #232b39;
+  --muted: #29303d;
+  --input: #46505f;
+  --success: #22c55e;
+  --diff-added: #22c55e;
+  --diff-removed: #ff5c5c;
+  --destructive: #ff5c5c;
+  --destructive-foreground: #111827;
+  --destructive-text: #ff8181;
+}

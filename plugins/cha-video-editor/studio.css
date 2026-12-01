@@ -1,0 +1,503 @@
+.ve-projects,
+.ve-shell {
+  --ws-ground: var(--canvas, #121826);
+  --ws-text: var(--ink, #e4e4e7);
+  --ws-panel: color-mix(in srgb, var(--ws-text) 3%, var(--ws-ground));
+  --ws-head: color-mix(in srgb, var(--ws-text) 5%, var(--ws-ground));
+  --ws-field: var(--ws-ground);
+  --ws-hover: color-mix(in srgb, var(--ws-text) 8%, var(--ws-ground));
+  --ws-line: var(--border, #2e3441);
+  --ws-secondary: var(--muted-foreground, #a7a9af);
+  --ws-active: var(--primary, #65baff);
+  --ws-selected: color-mix(in srgb, var(--ws-active) 65%, var(--ws-text));
+  --ws-selection: color-mix(in srgb, var(--ws-active) 10%, var(--ws-ground));
+  --ws-selection-edge: color-mix(in srgb, var(--ws-active) 42%, var(--ws-ground));
+  --ws-focus: var(--ring, var(--ws-active));
+  --ws-alert: light-dark(#884700, #ffd19e);
+  --ws-error: light-dark(#a82f29, #ffb4a8);
+  --ws-success: light-dark(#206346, #9ddbbc);
+  --ws-backdrop: rgb(6 10 18 / 58%);
+  --ws-font: var(--font-sans, system-ui);
+  --ws-s1: 4px;
+  --ws-s2: 8px;
+  --ws-s3: 12px;
+  --ws-s4: 16px;
+  --ve-bg: var(--ws-ground);
+  --ve-panel: var(--ws-panel);
+  --ve-edge: var(--ws-line);
+  --ve-text: var(--ws-text);
+  --ve-muted: var(--ws-secondary);
+  --ve-mint: var(--ws-active);
+  color: var(--ve-text);
+  font-family: var(--ws-font);
+  background-color: var(--ve-bg);
+  color-scheme: inherit;
+}
+.ve-projects {
+  height: 100%;
+  overflow: auto;
+  padding: clamp(16px, 3.8vw, 58px);
+}
+.ve-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.ve-brand,
+.ve-libtitle,
+.ve-create header,
+.ve-slate,
+.ve-mark,
+.ve-startchat h3,
+.ve-primary,
+.ve-library button,
+.ve-search,
+.ve-formatmeta,
+.ve-pair,
+.ve-presets,
+.ve-banner,
+.ve-transfer {
+  display: flex;
+  align-items: center;
+}
+.ve-brand {
+  gap: 14px;
+  max-width: 1440px;
+  margin: 0 auto 42px;
+  border-bottom: 1px solid var(--ve-edge);
+  padding-bottom: 23px;
+}
+.ve-brand h1 {
+  font-weight: 620;
+  font-size: 22px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.ve-brand h1 span {
+  color: var(--ve-mint);
+  font-weight: 360;
+}
+.ve-mark {
+  width: 32px;
+  height: 32px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  transform: skew(-13deg);
+}
+.ve-mark i {
+  height: 4px;
+  width: 24px;
+  background: var(--ve-mint);
+}
+.ve-mark i:nth-child(2) {
+  background: linear-gradient(
+    to right,
+    var(--ve-mint) 44%,
+    transparent 44% 56%,
+    var(--ve-mint) 56%
+  );
+}
+.ve-workspace {
+  margin-left: auto;
+  color: var(--ve-muted);
+  font-size: 13px;
+}
+.ve-projectlayout {
+  max-width: 1440px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(260px, 0.65fr) minmax(340px, 1.35fr);
+  gap: clamp(22px, 4.3vw, 68px);
+}
+.ve-projects h2,
+.ve-startchat h3 {
+  margin: 0;
+  font-weight: 580;
+  letter-spacing: -0.6px;
+}
+.ve-projects h2 {
+  font-size: 22px;
+}
+.ve-create header {
+  gap: 9px;
+  margin: 4px 0 19px;
+}
+.ve-create header svg {
+  color: var(--ve-mint);
+  width: 19px;
+}
+.ve-formatview {
+  height: 190px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 17px 20px 37px;
+  border: 1px solid var(--ws-line);
+  border-radius: 8px;
+  background:
+    var(--ws-ground);
+}
+.ve-gate {
+  height: 100%;
+  max-width: 95%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: var(--ws-panel);
+  outline: 1px solid var(--ws-selection-edge);
+}
+.ve-gate span {
+  color: var(--ws-text);
+  font:
+    500 17px "SFMono-Regular",
+    monospace;
+}
+.ve-gate i {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-color: var(--ws-line);
+  border-style: solid;
+  border-width: 1px 0 0 1px;
+}
+.ve-gate i:nth-child(1) {
+  left: 0;
+  top: 0;
+}
+.ve-gate i:nth-child(2) {
+  right: 0;
+  top: 0;
+  transform: rotate(90deg);
+}
+.ve-gate i:nth-child(3) {
+  right: 0;
+  bottom: 0;
+  transform: rotate(180deg);
+}
+.ve-gate i:nth-child(4) {
+  left: 0;
+  bottom: 0;
+  transform: rotate(270deg);
+}
+.ve-formatmeta {
+  position: absolute;
+  bottom: 9px;
+  left: 13px;
+  right: 13px;
+  justify-content: space-between;
+  color: var(--ws-secondary);
+  font:
+    11px "SFMono-Regular",
+    monospace;
+}
+.ve-formatmeta b {
+  font-weight: 500;
+}
+.ve-projects form,
+.ve-startchat {
+  display: grid;
+  gap: 15px;
+}
+.ve-projects form {
+  margin-top: 20px;
+}
+.ve-projects label,
+.ve-startchat label,
+.ve-projects legend {
+  display: grid;
+  gap: 5px;
+  color: var(--ws-secondary);
+  font-size: 12px;
+}
+.ve-projects fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.ve-projects legend {
+  margin-bottom: 5px;
+}
+.ve-projects input,
+.ve-projects select,
+.ve-startchat textarea,
+.ve-startchat select {
+  min-width: 0;
+  border: 1px solid var(--ve-edge);
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: var(--ws-text);
+  background: var(--ws-field);
+  font-size: 13px;
+}
+.ve-projects button,
+.ve-startchat button,
+.ve-banner button,
+.ve-loading button {
+  cursor: pointer;
+  border: 1px solid var(--ve-edge);
+  border-radius: 6px;
+  background: var(--ws-panel);
+  color: var(--ws-text);
+  padding: 7px 10px;
+  font-size: 12px;
+}
+.ve-projects button:hover,
+.ve-startchat button:hover {
+  border-color: var(--ws-secondary);
+}
+.ve-projects button:disabled,
+.ve-startchat button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ve-projects :focus-visible,
+.ve-startchat :focus-visible {
+  outline: 2px solid var(--ve-mint);
+  outline-offset: 2px;
+}
+.ve-pair,
+.ve-presets {
+  gap: 6px;
+}
+.ve-pair label,
+.ve-presets button {
+  flex: 1;
+}
+.ve-presets button[aria-pressed="true"] {
+  border-color: var(--ws-selection-edge);
+  background: var(--ws-selection);
+  color: var(--ws-selected);
+}
+.ve-projects button.ve-primary,
+.ve-startchat .ve-primary {
+  background: var(--ws-text);
+  border-color: var(--ws-text);
+  color: var(--ws-ground);
+  justify-content: center;
+  gap: 8px;
+  font-weight: 660;
+  font-size: 13px;
+  padding: 10px;
+}
+.ve-projects svg,
+.ve-startchat svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.ve-libtitle {
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+.ve-library button {
+  gap: 7px;
+}
+.ve-projects label.ve-search {
+  display: flex;
+  gap: 9px;
+  border-bottom: 1px solid var(--ve-edge);
+  padding: 0 2px 7px;
+  color: var(--ws-secondary);
+}
+.ve-search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: 0;
+}
+.ve-projectrow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border-bottom: 1px solid var(--ve-edge);
+  padding: 9px 0;
+}
+.ve-projectrow button {
+  border: 0;
+  background: transparent;
+}
+.ve-openproject {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+.ve-openproject span {
+  min-width: 0;
+}
+.ve-openproject strong,
+.ve-openproject small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ve-openproject strong {
+  font-size: 14px;
+}
+.ve-openproject small,
+.ve-updated {
+  font-size: 11px;
+  color: var(--ve-muted);
+  margin-top: 4px;
+}
+.ve-slate {
+  justify-content: center;
+  width: 45px;
+  height: 35px;
+  background: var(--ws-panel);
+  color: var(--ws-text);
+  border-radius: 8px;
+}
+.ve-projectempty {
+  padding: clamp(40px, 9vh, 110px) 12px;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  color: var(--ve-muted);
+}
+.ve-projectempty > svg {
+  width: 31px;
+  height: 31px;
+  color: var(--ws-secondary);
+}
+.ve-projectempty h3 {
+  font-size: 17px;
+  font-weight: 540;
+  color: var(--ve-text);
+  margin: 13px 0 5px;
+}
+.ve-projectempty p {
+  font-size: 13px;
+  max-width: 320px;
+  line-height: 1.5;
+  margin: 0;
+}
+.ve-startchat {
+  padding: 15px;
+  align-content: start;
+}
+.ve-startchat h3 {
+  gap: 8px;
+  font-size: 15px;
+}
+.ve-startchat h3 svg {
+  color: var(--ve-mint);
+}
+.ve-startchat textarea {
+  min-height: 108px;
+  resize: vertical;
+}
+.ve-nativechat {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: var(--foreground, #e5ebf5);
+  background: var(--background, #13161b);
+}
+.ve-banner,
+.ve-transfer {
+  gap: 12px;
+  flex: none;
+  padding: 6px 14px;
+  background: color-mix(in srgb, var(--ws-error) 9%, var(--ws-ground));
+  color: var(--ws-error);
+  font-size: 12px;
+  z-index: 1;
+}
+.ve-banner button {
+  margin-left: auto;
+}
+.ve-transfer {
+  background: var(--ws-panel);
+  color: var(--ws-text);
+}
+.ve-loading,
+.ve-error {
+  padding: 22px;
+}
+.ve-error,
+.ve-startchat [role="alert"] {
+  color: var(--ws-error);
+}
+.ve-speech {
+  font-size: 12px;
+}
+.ve-speech summary {
+  cursor: pointer;
+}
+.ve-speech p {
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .ve-projects {
+    padding: 16px;
+  }
+  .ve-brand {
+    margin-bottom: 20px;
+  }
+  .ve-projectlayout {
+    grid-template-columns: 1fr;
+  }
+  .ve-formatview {
+    height: 145px;
+  }
+  .ve-projectempty {
+    padding: 25px;
+  }
+  .ve-updated {
+    display: none;
+  }
+}
+.ve-variants {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 4px 12px;
+  background: var(--ws-head);
+  font-size: 12px;
+}
+.ve-variants span {
+  color: var(--ve-muted);
+}
+.ve-variants button,
+.ve-qc button {
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-head);
+  padding: 3px 7px;
+  color: var(--ws-text);
+}
+.ve-qc {
+  margin-top: 8px;
+  font-size: 11px;
+}
+.ve-qc summary {
+  cursor: pointer;
+}
+.ve-qc button {
+  margin: 6px 0;
+}
+.ve-qc dl,
+.ve-qc dl div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 6px;
+}
+.ve-qc dl div {
+  grid-column: 1/-1;
+}
+.ve-qc dt {
+  color: var(--ws-secondary);
+}
+.ve-qc dd {
+  margin: 0;
+}

@@ -1,0 +1,173 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cha-motion-panel {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  padding: 8px;
+  font-size: 12px;
+  color: var(--ws-text);
+}
+.cha-motion-panel header,
+.cha-motion-panel label,
+.cha-motion-panel > div:not([role="tree"]),
+.cha-motion-actions,
+.cha-motion-panel details > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.cha-motion-panel header {
+  justify-content: space-between;
+}
+.cha-motion-panel header span,
+.cha-motion-panel small {
+  color: var(--ws-secondary);
+}
+.cha-motion-panel button,
+.cha-motion-panel select,
+.cha-motion-panel input,
+.cha-motion-panel textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  min-width: 0;
+  padding: 4px 6px;
+}
+.cha-motion-panel button {
+  cursor: pointer;
+}
+.cha-motion-panel [aria-pressed="true"],
+.cha-motion-panel [aria-selected="true"] {
+  background: var(--ws-selection);
+  border-color: var(--ws-selection-edge);
+}
+.cha-motion-panel [role="tree"] {
+  display: grid;
+  max-height: 180px;
+  overflow: auto;
+}
+.cha-motion-panel [role="treeitem"] {
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cha-motion-panel details {
+  border-top: 1px solid var(--ws-line);
+  padding: 5px 0;
+}
+.cha-motion-panel summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.cha-motion-panel label {
+  justify-content: space-between;
+  margin: 4px 0;
+}
+.cha-motion-panel label > * {
+  max-width: 72%;
+}
+.cha-motion-panel textarea {
+  min-height: 240px;
+  width: 100%;
+  resize: vertical;
+  font-family: monospace;
+  font-size: 11px;
+}
+.cha-motion-panel pre {
+  max-height: 130px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.cha-motion-panel [role="alert"] {
+  color: var(--ws-error);
+}
+.cha-motion-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 22;
+  pointer-events: none;
+  overflow: hidden;
+}
+.cha-motion-overlay svg {
+  touch-action: none;
+}
+.cha-motion-overlay-error {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: color-mix(in srgb, var(--ws-error) 9%, var(--ws-ground));
+  color: var(--ws-error);
+  z-index: 25;
+}
+.cha-motion-snap {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  z-index: 1;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--ws-panel);
+  color: var(--ws-text);
+  padding: 2px 5px;
+  font-size: 10px;
+  border-radius: 6px;
+}
+.cha-motion-snap select {
+  max-width: 8rem;
+  color: inherit;
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  font-size: inherit;
+}
+.cha-motion-timebar {
+  position: relative;
+  height: 25px;
+  margin: 8px 0;
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  touch-action: none;
+}
+.cha-motion-timebar [data-motion-interval] {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  min-width: 2px;
+  background: var(--ws-selection);
+  border: 1px solid var(--ws-selection-edge);
+  cursor: grab;
+  touch-action: none;
+}
+.cha-motion-timebar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 7px;
+  background: var(--ws-active);
+  cursor: ew-resize;
+}
+.cha-motion-timebar b {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  pointer-events: none;
+  background: var(--ws-secondary);
+}
+.cha-motion-caption-panel fieldset {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 4px 0;
+  margin: 0;
+  border: 0;
+}
+.cha-motion-caption-panel textarea {
+  min-height: 64px;
+}
+}

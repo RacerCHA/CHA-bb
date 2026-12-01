@@ -1,0 +1,39 @@
+{
+  "name": "bb-plugin-cha-telegram",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "Telegram · личный аккаунт",
+    "description": "Общее серверное подключение Telegram для плагинов и агентов BB.",
+    "branding": {
+      "icon": "Send"
+    },
+    "server": "./server.ts",
+    "skills": [
+      "skills"
+    ]
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.8.1",
+    "proper-lockfile": "^4.1.2",
+    "teleproto": "^1.234.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.0.0",
+    "better-sqlite3": "^12.0.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.23.15"
+  },
+  "private": true,
+  "scripts": {
+    "connect": "node connect.mjs",
+    "check": "tsc --noEmit"
+  }
+}

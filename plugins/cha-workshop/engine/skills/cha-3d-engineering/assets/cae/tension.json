@@ -1,0 +1,13 @@
+{
+  "revision": "axial-verification-r1",
+  "geometry": "tension.geo",
+  "material_model": "homogeneous isotropic linear elastic",
+  "E_MPa": 3000, "nu": 0.35,
+  "boundary_mm": [["left",1,0],["sym_y",2,0],["sym_z",3,0],["right",1,0.04]],
+  "observation_face": "right", "reaction_component": 1,
+  "mesh_sizes_mm": [3, 1.5],
+  "minimum_mean_ratio": 0.1,
+  "reaction_convergence_relative": 0.01,
+  "expected_reaction_N": 96, "expected_relative_tolerance": 0.01,
+  "assumptions": "Illustrative material. Smooth 40 x 8 x 4 mm bar in imposed axial extension. Symmetry planes allow transverse contraction. Layer bonding, infill, creep, plasticity and production components are outside this verification."
+}

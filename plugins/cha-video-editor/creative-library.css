@@ -1,0 +1,256 @@
+@scope (.ve-shell) to (.ve-nativechat) {
+.cr-library {
+  container-type: inline-size;
+  min-width: 0;
+  max-height: 85vh;
+  overflow: auto;
+  padding: 12px;
+  color: var(--ws-text);
+  background: var(--ws-panel);
+  font:
+    13px/1.45 var(--ws-font);
+}
+.cr-library header h3 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+.cr-library nav,
+.cr-row,
+.cr-search,
+.cr-pager,
+.cr-colors {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cr-library nav {
+  border-bottom: 1px solid var(--ws-line);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.cr-library button,
+.cr-library select,
+.cr-library input,
+.cr-library textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.cr-library button,
+.cr-library select {
+  background: var(--ws-field);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+.cr-library button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.cr-library button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.cr-library button.cr-active,
+.cr-library button[aria-pressed="true"] {
+  border-color: var(--ws-selection-edge);
+  background: var(--ws-selection);
+}
+.cr-library input:not([type="color"]),
+.cr-library textarea {
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-field);
+  padding: 6px 8px;
+}
+.cr-library select option {
+  background: var(--ws-field);
+  color: var(--ws-text);
+}
+.cr-search input {
+  flex: 1;
+  min-width: 130px;
+}
+.cr-pager {
+  margin: 9px 0;
+  justify-content: flex-end;
+}
+.cr-pager > span:first-child {
+  margin-right: auto;
+}
+.cr-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 36%);
+  gap: 14px;
+}
+.cr-layout:not(:has(.cr-detail)) {
+  grid-template-columns: 1fr;
+}
+.cr-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(122px, 1fr));
+  align-content: start;
+  gap: 7px;
+}
+.cr-cards button {
+  align-items: start;
+  text-align: left;
+  flex-direction: column;
+  min-width: 0;
+  padding: 5px !important;
+}
+.cr-cards strong {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cr-cards img,
+.cr-cards .cr-icon,
+.cr-cards .cr-palette {
+  width: 100%;
+  height: 62px;
+  background: var(--ws-panel);
+  object-fit: cover;
+  border-radius: 8px;
+}
+.cr-palette {
+  display: flex;
+  overflow: hidden;
+}
+.cr-palette i {
+  flex: 1;
+}
+.cr-icon {
+  display: grid;
+  place-content: center;
+  color: var(--ws-secondary);
+  font:
+    26px Georgia,
+    serif;
+}
+.cr-library small {
+  opacity: 0.75;
+}
+.cr-detail {
+  min-width: 0;
+  border-left: 1px solid var(--ws-line);
+  padding-left: 12px;
+}
+.cr-detail a,
+.cr-detail small,
+.cr-detail label,
+.cr-form label {
+  display: block;
+  margin: 5px 0;
+}
+.cr-library a {
+  color: var(--ws-selected);
+  overflow-wrap: anywhere;
+}
+.cr-detail h4,
+.cr-form h4 {
+  margin: 4px 0 8px;
+  font-size: 15px;
+}
+.cr-detail p,
+.cr-form p {
+  margin: 4px 0 8px;
+}
+.cr-library pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 205px;
+  overflow: auto;
+  background: var(--ws-field);
+  padding: 8px;
+  font: 11px/1.4 monospace;
+}
+.cr-library .cr-strip {
+  width: 100%;
+  height: 40px;
+  object-fit: contain;
+}
+.cr-form {
+  display: grid;
+  gap: 6px;
+}
+.cr-form label {
+  min-width: 0;
+}
+.cr-form label > input,
+.cr-form label > textarea,
+.cr-form label > select,
+.cr-detail label > select {
+  display: block;
+  width: 100%;
+}
+.cr-form textarea {
+  min-height: 62px;
+}
+.cr-row {
+  align-items: end;
+}
+.cr-row label {
+  flex: 1 1 100px;
+}
+.cr-colors input {
+  padding: 0;
+  width: 72px;
+  height: 28px;
+}
+.cr-library details {
+  padding: 7px 0;
+}
+.cr-library summary {
+  cursor: pointer;
+}
+.cr-feedback {
+  color: var(--ws-success);
+}
+.cr-error {
+  color: var(--ws-error);
+  white-space: pre-wrap;
+}
+.cr-job {
+  border: 1px solid var(--ws-line);
+  border-radius: 7px;
+  padding: 9px;
+  display: grid;
+  gap: 6px;
+}
+.cr-job small {
+  display: block;
+}
+.cr-library audio,
+.cr-library video,
+.cr-library img {
+  max-width: 100%;
+}
+.cr-job img,
+.cr-job video {
+  max-height: 210px;
+  object-fit: contain;
+}
+.cr-library:focus-within {
+  scroll-margin-top: 12px;
+}
+@container (max-width:570px) {
+  .cr-layout {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .cr-detail {
+    border-left: 0;
+    border-bottom: 1px solid var(--ws-line);
+    padding: 0 0 9px;
+  }
+  .cr-cards {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}
+}

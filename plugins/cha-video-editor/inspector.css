@@ -1,0 +1,173 @@
+@scope (:is(.ve-shell, .cha-finishing:not(.ve-shell *))) to (.ve-nativechat) {
+.cha-editor .cha-scrub {
+  display: flex;
+  align-items: center;
+  min-height: 26px;
+  gap: 3px;
+  color: var(--ws-secondary);
+  font-size: 11px;
+  min-width: 0;
+}
+.cha-scrub-label {
+  flex: 1;
+  min-width: 38px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.15;
+  user-select: none;
+}
+.cha-editor .cha-scrub-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+  width: 82px;
+  border-bottom: 1px solid var(--ws-line);
+}
+.cha-editor .cha-scrub-value input {
+  appearance: none;
+  cursor: ew-resize;
+  touch-action: none;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  background: none !important;
+  box-shadow: none;
+  border: 0 !important;
+  border-radius: 0;
+  padding: 3px 2px;
+  min-width: 0;
+  width: 100%;
+  height: 21px;
+  color: var(--ws-text);
+}
+.cha-scrub-value input:not([readonly]) {
+  cursor: text;
+  background: var(--ws-field) !important;
+}
+.cha-scrub-value small {
+  color: var(--ws-secondary);
+  white-space: nowrap;
+  font-size: 9px;
+}
+.cha-editor .cha-inspector-reset,
+.cha-editor .cha-param-key button {
+  border: 0;
+  background: none;
+  color: var(--ws-text);
+  min-width: 12px;
+  height: 20px;
+  padding: 0 1px;
+  line-height: 1;
+  font-size: 13px;
+}
+.cha-editor .cha-param-key {
+  display: flex;
+  align-items: center;
+}
+.cha-editor .cha-param-key button[aria-pressed="true"] {
+  color: var(--ws-selected);
+}
+.cha-editor .cha-param-key button:disabled,
+.cha-editor .cha-inspector-reset:disabled {
+  opacity: 0.3;
+}
+.cha-editor .cha-fold summary .cha-inspector-reset {
+  margin-left: auto;
+}
+.cha-inspector-switches {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 4px 0;
+}
+.cha-editor .cha-inspector-switches button {
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  padding: 3px 6px;
+  color: var(--ws-text);
+  font-size: 10px;
+}
+.cha-editor .cha-inspector-switches button[aria-pressed="true"] {
+  color: var(--ws-selected);
+  border-color: var(--ws-selection-edge);
+}
+.cha-transform-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: move;
+  --handle: var(--ws-active);
+  stroke: var(--handle);
+  stroke-width: 1;
+  overflow: hidden;
+}
+.cha-transform-overlay.is-crop {
+  --handle: #f5b65c;
+  cursor: crosshair;
+}
+.cha-transform-overlay.is-crop polygon {
+  stroke-dasharray: 5 3;
+}
+.cha-transform-overlay rect,
+.cha-transform-overlay circle {
+  fill: #24272abf;
+}
+.cha-transform-overlay .is-locked {
+  stroke: #999;
+  stroke-dasharray: 4 3;
+  pointer-events: none;
+}
+.cha-editor .cha-monitor-toolset {
+  display: flex;
+  gap: 3px;
+  min-width: 0;
+  align-items: center;
+}
+.cha-editor .cha-monitor-toolset select {
+  font-size: 10px;
+  max-width: 90px;
+  background: var(--ws-field);
+  color: var(--ws-text);
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  height: 22px;
+  padding: 0 2px;
+}
+@container (max-width:480px) {
+  .cha-editor .cha-monitor-toolset select {
+    max-width: 55px;
+  }
+}
+.cha-editor .cha-inspector-objects {
+  height: 23px;
+  min-width: 0;
+  max-width: 48%;
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-line);
+  color: var(--ws-text);
+  font-size: 10px;
+}
+.cha-editor .cha-inspect-name b small {
+  display: block;
+  color: var(--ws-secondary);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+.cha-transform-overlay.is-text {
+  --handle: var(--ws-active);
+}
+.cha-transform-overlay.is-text polygon {
+  stroke-dasharray: 3 2;
+}
+.cha-ve-trim-controls .cha-scrub .cha-scrub-label {
+  max-width: 96px;
+}
+.cha-ve-trim-controls .cha-scrub-value {
+  width: 66px;
+}
+}
